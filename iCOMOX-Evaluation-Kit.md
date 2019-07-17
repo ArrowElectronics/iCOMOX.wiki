@@ -17,7 +17,7 @@ The iCOMOX Evaluation Kit (part number [SRT-ICOMOX-KIT](https://www.arrow.com/en
 * The iCOMOX Monitor PC software provides a Graphical User Interface (GUI) for a PC to communicate with the iCOMOX. 
 
 ## Block Diagram
-![](https://github.com/sgm6733/ico1/blob/master/images/iCOMOX_DA_eval_kit_block_diagram_jun21.png)
+![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_DA_eval_kit_block_diagram_jun21.png)
 
 # Next Steps
 * [Quick Start](Quick-Start)
