@@ -20,7 +20,7 @@ D2XX drivers allow the iCOMOX Monitor (and other applications as well) direct ac
    **Figure: Setup executable FTDI D2XX driver in** https://www.ftdichip.com/Drivers/D2XX.htm 
 
 ## Serial Mux 
-The Serial API Multiplexer (Serial Mux) is a windows service that allows for multiple iCOMOX concurrent connections to the PC. To install the SerialMux:
+The Serial API Multiplexer (Serial Mux) is a windows service that allows for multiple iCOMOX concurrent connections to the PC. To install the Serial Mux:
 1. Go to https://www.shiratech-solutions.com/products/iCOMOX/ and download zip archive file named SerialMuxInstaller with the Serial Mux version appended.
 2. Unzip the installer zip archive.
 3. Launch the Serial Mux Installer (setup.exe).
@@ -29,7 +29,7 @@ The Serial API Multiplexer (Serial Mux) is a windows service that allows for mul
 
    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200"> 
 
-   **Figure: Configuring the COM port of the SerialMux**  
+   **Figure: Configuring the COM port of the Serial Mux**  
 
 The API serial port will be the 4th one in the list of 4 devices installed when the FTDI driver was installed. For example, if serial ports COM3, COM4, COM5 and COM6 were installed, the API port would be the fourth one of these, COM6.
 
@@ -53,7 +53,7 @@ The API serial port will be the 4th one in the list of 4 devices installed when 
    **Figure: The iCOMOX Monitor communicating with the iCOMOX**  
  
 4. `TBD` – SmartMesh communication indicator
-5. After 1-2 seconds, The FFT plot start showing live FFT analysis of the vibrations (left-hand side plot) and the magnetic field (righthand side plot). The horizontal axes of the plots are the frequency in Hz in logarithmic scale, and the vertical axes of the plots are the amplitude in dB.
-6. The axis selectors are used to select between the X-, Y- and Z-axis. 
+5. After 1-2 seconds, The FFT plot start showing live FFT analysis of the vibrations (left-hand side plot) and the magnetic field (righthand side plot). The horizontal axis of the plots are the frequency in Hz in logarithmic scale, and the vertical axis of the plots are the amplitude in dB.
+6. The axis selectors are used to select between the X, Y and Z-axis. 
 7. The temperature indicator indicates live temperature in <sup>o</sup>C.
 8. The motor speed indicator indicates the live motor speed in RPM. 
