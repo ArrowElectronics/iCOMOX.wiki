@@ -3,5 +3,6 @@ The iCOMOX has two CR2450N batteries inside. Follow these instructions to replac
 * Remove the screw at the middle of the card.
 * Replace the two batteries with CR2450N. Assemble and reinstall the iCOMOX to the motor.
 * Disconnect the USB cable from the iCOMOX, remove the four screws at the corners and open yellow cover.
-* Take out the electronic card. 
+* Take out the electronic card.  
+
 **Attention:** Avoid detaching the black wires connected to the card.  
