@@ -5,7 +5,7 @@ The iCOMOX Evaluation Kit firmware is a CrossCore Embedded Studio (CCES) 2.8.3 p
 3. The description of the files and the functionalities are listed in Table below.
 4. After compilation, the hex files (either debug or release) can be uploaded to the ADuCM4050 either using the JTAG or using the flash programmer (section‎ [Updating Firmware](Updating-Firmware)).
 
-Elements of the code of the FW:
+**Elements of the code of the Firmware:**
 
 | File name | Task | Description |
 | :--- | :--- | :--- |
