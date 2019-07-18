@@ -25,7 +25,7 @@ The iCOMOX Evaluation Kit (part number [SRT-ICOMOX-KIT](https://www.arrow.com/en
 * [iCOMOX Firmware source code details](iCOMOX-Firmware-Source-Code)
 * [iCOMOX Monitor source code details](iCOMOX-Monitor-Source-Code)
 * [Mechanical Structure and Mounting](Mechanical-Structure-and-Mounting)
-* [Battery Replacement](Battery-replacement)
+* [Battery Replacement](Battery-Replacement)
 
 # Reference documentation  
 * [BOM](../blob/master/board_design/COMOX-VER1-17-12-2018.xlsx)
