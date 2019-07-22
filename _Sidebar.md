@@ -8,7 +8,7 @@
   * [Mechanical Structure and Mounting][mechanical]
   * [Battery Replacement][battery]
 
-[home]: https://github.com/ArrowElectronics/iCOMOX/wiki
+[home]: 
 [eval]: https://github.com/ArrowElectronics/iCOMOX/wiki/iCOMOX-Evaluation-Kit
 [quick]: https://github.com/ArrowElectronics/iCOMOX/wiki/Quick-Start
 [updating_firmware]: https://github.com/ArrowElectronics/iCOMOX/wiki/Updating-Firmware
