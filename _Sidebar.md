@@ -10,9 +10,9 @@
 
 [home]: https://github.com/ArrowElectronics/iCOMOX/wiki
 [eval]: iCOMOX-Evaluation-Kit
-[quick]: https://github.com/ArrowElectronics/iCOMOX/wiki/Quick-Start
-[updating_firmware]: https://github.com/ArrowElectronics/iCOMOX/wiki/Updating-Firmware
-[firmware_code]: https://github.com/ArrowElectronics/iCOMOX/wiki/iCOMOX-Firmware-Source-Code
-[monitor_code]: https://github.com/ArrowElectronics/iCOMOX/wiki/iCOMOX-Monitor-Source-Code
-[mechanical]: https://github.com/ArrowElectronics/iCOMOX/wiki/Mechanical-Structure-and-Mounting
-[battery]: https://github.com/ArrowElectronics/iCOMOX/wiki/Battery-Replacement
+[quick]: Quick-Start
+[updating_firmware]: Updating-Firmware
+[firmware_code]: iCOMOX-Firmware-Source-Code
+[monitor_code]: iCOMOX-Monitor-Source-Code
+[mechanical]: Mechanical-Structure-and-Mounting
+[battery]: Battery-Replacement
