@@ -1,5 +1,5 @@
 # My menu
-* [iCOMOX][home]()
+* [iCOMOX]()
 * [iCOMOX Evaluation Kit][eval]
   * [Quick Start][quick]
   * [Updating Firmware][updating_firmware]
