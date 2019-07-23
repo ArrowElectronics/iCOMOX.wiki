@@ -15,6 +15,7 @@ This procedure should be used when there is a new release of the FW of the iCOMO
     8. If the autobaud fails when trying to send the second stage kernel, retry steps ii-vii.
     9. Once the operation completes, press RESET again, without holding the BOOT button.
     10. The new FW should now be running.  
-        <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
+   
+       <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
     
         **Figure: The iCOMOX flash programmer**
