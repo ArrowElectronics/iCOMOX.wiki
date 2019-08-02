@@ -3,10 +3,10 @@
 # Introduction
 iCOMOX is an open development platform for Condition Based Monitoring (CBM) of industrial equipment, assets and structures. This dual-purpose platform can be used by OEMs for prototyping CBM applications or as a ready-to-deploy solution for System Integrators (SIs) and service providers.
 
-### Product photo
+### Product Photo
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/3_no%20ADI.png" width="600" />
 
-### Block diagram
+### Block Diagram
 
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Siratech_ICOMOX_Block%20Diagram_May10.png" width="600" />
 
