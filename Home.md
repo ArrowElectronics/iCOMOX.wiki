@@ -11,7 +11,7 @@ iCOMOX is an open development platform for Condition Based Monitoring (CBM) of i
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Siratech_ICOMOX_Block%20Diagram_May10.png" width="600" />
 
 ### Further Details
-See [product brief](../blob/master/board_design/iCOMOX_June_17_2Page%20Version.pdf) for a summary of product features and benefits.
+See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of product features and benefits.
 
 ### Featured Products
 [Analog Devices ADuCM4050](https://www.arrow.com/en/products/search?cat=&q=ADuCM4050&r=true): Ultra low power ARM® Cortex®-M4F MCU with integrated power management  
