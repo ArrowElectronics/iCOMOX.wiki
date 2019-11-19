@@ -61,7 +61,7 @@ To program the Flash, perform the following steps:
 
   ***   
 
-  **Note**: For more detailed instructions regarding the unmounting and opening of the iCOMOX, refer to Section 6: [Replacing the Batteries]().  
+  **Note**: For more detailed instructions regarding the unmounting and opening of the iCOMOX, refer to Section 6: [Battery Replacement](Battery-Replacement).  
 
   ***   
 
@@ -77,7 +77,7 @@ To program the Flash, perform the following steps:
 &nbsp; &nbsp; &nbsp;  **Figure: iCOMOX Flash Programmer**   
 
   ***   
-  **Note**: For the PC to correctly recognize the iCOMOX, the FTDI driver must be installed. For installation instructions, refer to [appendix A]().    
+  **Note**: For the PC to correctly recognize the iCOMOX, the FTDI driver must be installed. For installation instructions, refer to [Appendix A](Appendix-A).    
   
   ***   
 
