@@ -37,7 +37,7 @@ a. Follow the relevant instructions.
 b. Select the ‘I agree to the license terms and conditions’ checkbox.  
 c. Click Install, restart the PC and repeat the installation process from Step 1.  
 
-7. When additional installations are not required:  
+7. When additional installations are **not** required:  
 a. Select the ‘I agree to the license terms and conditions’ checkbox.  
 b. Click Install. The Successfully Installed window appears.  
 
