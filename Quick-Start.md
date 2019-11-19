@@ -47,7 +47,7 @@ Before running the iCOMOX Data Acquisition Kit for the first time, perform the f
   ***  
 
 10. Verify the following, which signifies that the connection has been established successfully:  
-   - The Colored Status Indicator is green.   
+   &nbsp;- The Colored Status Indicator is green.   
    - The Status Bar displays the Connected to iCOMOX message.  
    - The iCOMOX green LED should repeatedly toggle on and off.  
 
