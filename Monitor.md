@@ -115,7 +115,7 @@ When in USB Mode, the Information View displays the following data:
 <ul>
 <li>Firmware release version. </li>
 <li>Firmware build version. </li>
-<li>BIT status code – Built-in test result. 0x00 means that all components passed the test successfully. Other status codes represent sensors that did not pass the test (in such case, please refer to the <a href=""> Troubleshooting </a> section).</li>
+<li>BIT status code – Built-in test result. 0x00 means that all components passed the test successfully. Other status codes represent sensors that did not pass the test (in such case, please refer to the <a href="https://github.com/ArrowElectronics/iCOMOX/wiki/Troubleshooting"> Troubleshooting </a> section).</li>
 <li>SMIP software version – describes the SMIP component firmware version.</li>
 </ul>
 </li>
