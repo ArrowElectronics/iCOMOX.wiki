@@ -3,10 +3,44 @@ The iCOMOX Flash Programmer is a Windows utility for programming the flash memor
 To install the iCOMOX Flash Programmer, perform the following steps:  
 1. Download and run the latest version of the iCOMOX Flash Programmer from: [https://www.shiratech-solutions.com/products/icomox/]()  
 The iCOMOX Flash Programmer Setup Wizard opens.   
+
  <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
 &nbsp; &nbsp; &nbsp;  **Figure: iCOMOX Flash Programmer Installer**   
+
 2. Click Next. The Setup Type window opens.  
+
+ <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+
+&nbsp; &nbsp; &nbsp;  **Figure: iCOMOX Flash Programmer Installer**   
+
+3. Click Typical. The Select Installation Folder window opens.    
+
  <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
 &nbsp; &nbsp; &nbsp;  **Figure: iCOMOX Flash Programmer Installer**    
+
+4. Browse to the installation path on your PC and click Next. The Begin Installation window opens.   
+
+ <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+
+&nbsp; &nbsp; &nbsp;  **Figure: iCOMOX Flash Programmer Installer**     
+
+5. Click Install to begin installation. The License Terms window appears.   
+
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+
+&nbsp; &nbsp; &nbsp;  **Figure: iCOMOX Flash Programmer Installer**    
+
+6. When additional installations are required:  
+a. Follow the relevant instructions.  
+b. Select the ‘I agree to the license terms and conditions’ checkbox.  
+c. Click Install, restart the PC and repeat the installation process from Step 1.  
+
+7. When additional installations are not required:  
+a. Select the ‘I agree to the license terms and conditions’ checkbox.  
+b. Click Install. The Successfully Installed window appears.  
+
+
+
+
