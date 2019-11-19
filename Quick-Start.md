@@ -23,6 +23,11 @@ Before running the iCOMOX Data Acquisition Kit for the first time, perform the f
   ***   
   **Note**: If the COM port drop-down menu is empty, close the iCOMOX Monitor window, turn the iCOMOX off and then on again, and repeat from Step 2.   
 
-  ***  
+  ***    
+
+ <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_monitor_architecture_June21.jpg">                
+
+&nbsp; &nbsp; &nbsp;  **Figure: Functional block diagram of the iCOMOX monitor**  
+ 
 
 
