@@ -98,6 +98,16 @@ The Configuration View displays the following three main functional areas:
  **Figure: Monitor Information View**   
 
 When in USB Mode, the Information View displays the following data:  
+
+<ul>
+<li>iCOMOX hardware information:
+<ul>
+<li>Type/Edition. </li>
+<li>Board revision.</li>
+<li>MCU serial number.</li>
+</ul>
+</li>
+</ul>
 • iCOMOX hardware information:   
         -  Type/Edition.  
         -  Board revision.  
