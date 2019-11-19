@@ -57,6 +57,16 @@ Before running the iCOMOX Data Acquisition Kit for the first time, perform the f
 
 11. Verify that live data is displayed, in accordance with the sensors selected in Step 8.  
 
+## Connecting with the SmartMesh  
+### To connect with the SmartMesh, perform the following steps:  
+1. Connect the iCOMOX dongle to the PC to prepare for SmartMesh IP (SMIP) communications mode.   
+2. Turn on the iCOMOX by sliding the slide switch on the iCOMOX (see chapter 4 - Connecting the iCOMOX Kit).  
+3. The iCOMOX LED will illuminate in orange and the board will vibrate for 2 seconds, indicating that the built-in test is in progress. Once completed, the iCOMOX LED will be illuminated in green, signaling that the iCOMOX has loaded successfully. If a hardware malfunction has been detected, the LED will illuminate in red (refer to the Troubleshooting section).  
+4. Launch the Device Manager. You should note four different and consecutive COM ports which represent the dongle.  
+5. Launch the iCOMOX Monitor (when installation is required, refer to the chapter 8.2 - Monitor Installation Instructions). Monitor Launch can take up to 40 seconds.  
+6. In the Configuration view, select the sensor data to be acquired.  
+
+
  
 
  
