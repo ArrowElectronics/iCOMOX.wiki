@@ -8,7 +8,7 @@
    <tr>
         <td>PC does not recognize the iCOMOX</td>
         <td>Missing driver for the FTDI</td>    
-        <td>Follow the instructions in <a href="">Appendix A: FTDI D2XX Driver </a> </td>   
+        <td>Follow the instructions in <a href="https://github.com/ArrowElectronics/iCOMOX/wiki/Appendix-A">Appendix A: FTDI D2XX Driver </a> </td>   
     </tr>  
     <tr>
         <td rowspan="4">Monitor does not connect to the iCOMOX. The Colored Status Indicator on the Monitor appears red instead of green after clicking the Connect button.</td>
