@@ -40,6 +40,12 @@ Before running the iCOMOX Data Acquisition Kit for the first time, perform the f
   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
     
 **Figure: The Colored Status Indicator Color Table – USB Connection**  
+ 
+  ***   
+  **Note**: 5-10 seconds after the Colored Status Indicator in the iCOMOX Monitor Software turns green, the signals from the sensors appear on the plots. The green LED on the iCOMOX device blinks repeatedly when data is being transferred from the iCOMOX to the PC. When data is not being transferred, the green iCOMOX LED remains green during normal operation or red if the built-in self-test has failed indicating possible hardware malfunction.   
+  
+  ***  
+ 
 
  
 
