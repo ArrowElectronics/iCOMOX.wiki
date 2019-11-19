@@ -105,5 +105,8 @@ o MCU serial number.
 • iCOMOX firmware information:  
 o Firmware release version.  
 o Firmware build version.  
+o BIT status code – Built-in test result. 0x00 means that all components passed the test successfully. Other status codes represent sensors that did not pass the test (in such case, please refer to the Troubleshooting section).  
+o SMIP software version – describes the SMIP component firmware version.  
+
 
 
