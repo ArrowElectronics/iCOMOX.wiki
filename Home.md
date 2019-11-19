@@ -39,6 +39,8 @@ See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of 
 * [iCOMOX Monitor](Monitor)
 * [Mechanical Structure and Mounting](Mechanical-Structure-and-Mounting)
 * [Battery Replacement](Battery-Replacement)
+* [Troubleshooting](Troubleshooting)
+* [Appendix](Appendix-A)
 
 # Reference documentation  
 * [BOM](../blob/master/board_design/COMOX-VER1-17-12-2018.xlsx)
