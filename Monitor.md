@@ -120,6 +120,26 @@ When in USB Mode, the Information View displays the following data:
 </ul>
 </li>
 </ul>
+
+ ***   
+  **Note**: In rare cases the iCOMOX may start transmitting this information before connecting. Simply click ‘Disconnect’ and then ‘Connect’ in the iCOMOX Monitor software, to complete the reset action.  
+ 
+ ***
+
+When in SmartMesh mode, information about the dongle is displayed.  
+
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+
+ **Figure: In SmartMesh Mode **    
+
+## Installing the iCOMOX Monitor  
+To install the iCOMOX Monitor, perform the following steps:  
+1. Download the iCOMOX installer file from:  
+[http://www.shiratech-solutions.com/products/icomox/]().
+2. Run the installer file to launch the installer. You may first need to uninstall an existing previous version. The Setup Wizard opens.  
+
+
+
  
 
 
