@@ -27,7 +27,14 @@ Before running the iCOMOX Data Acquisition Kit for the first time, perform the f
 
  <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_monitor_architecture_June21.jpg">                
 
-&nbsp; &nbsp; &nbsp;  **Figure: The Monitor Configuration Tab**  
+&nbsp; &nbsp; &nbsp;  **Figure: The Monitor Configuration Tab**   
+
+8. Click the Configuration tab and from the Configuration view, select the sensor data to be acquired.  
+9. Click Connect.  
+
+  ***   
+  **Note**:
+
  
 
 
