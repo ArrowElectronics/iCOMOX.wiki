@@ -1,7 +1,7 @@
 # Introduction  
 The iCOMOX Data Acquisition (DA) kit enables displaying all data acquired by the kit’s sensors while performing a basic signal processing analysis. In addition, the kit displays data statistics and an acquisition plan.  
 <br/> 
-The iCOMOX DA kit (refer to Figure 1) comprises the following four components:  
+The iCOMOX DA kit (Figure below) comprises the following four components:  
 * iCOMOX (1) – Mounted on the monitored equipment.
 * iCOMOX Dongle (2) – Connects to a PC USB port, providing wireless communication with the iCOMOX.
 * USB Cable (3) – Connects the iCOMOX to one of the USB ports of a PC, allowing wired communication. In addition, the USB-C cable provides the iCOMOX with its power supply (the iCOMOX can also be powered by internal batteries).
