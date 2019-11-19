@@ -14,7 +14,7 @@
 
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
-&nbsp; &nbsp; &nbsp;  **Figure: Monitor Overview**      
+&nbsp; &nbsp; &nbsp;  **Figure:**      
 
 ## Main Window  
 
