@@ -3,3 +3,6 @@ D2XX drivers allow the iCOMOX monitor (and other applications as well) direct ac
 To install the driver from FTDI website:    
 1. Go to [https://www.ftdichip.com/Drivers/D2XX.htm]().  
 2. Press the [setup executable]() which is often found on the top-right side of the table (see Figure ).   
+ <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+
+&nbsp; &nbsp; &nbsp;  **Figure: Setup Executable FTDI D2XX Driver**    
