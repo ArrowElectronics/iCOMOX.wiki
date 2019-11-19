@@ -72,6 +72,8 @@ Before running the iCOMOX Data Acquisition Kit for the first time, perform the f
 
 7. In the Communication panel, select the USB communication mode.  
 
+8. Open the drop-down menu. Four different COM ports should appear. Select the highest numbered COM port.  
+
 
  
 
