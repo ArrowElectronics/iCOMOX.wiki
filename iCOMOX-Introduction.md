@@ -13,7 +13,8 @@ The iCOMOX DA kit (refer to Figure 1) comprises the following four components:
 
 After installing the iCOMOX DA Monitor and connecting the iCOMOX to the PC using the USB-C cable or the SmartMesh IP Dongle, live data from the sensors is processed, using Fast Fourier Transform, and presented on the screen.  
  
-In the Statistics view, the moving average of each sensor is computed together with its standard deviation and its maximal and minimal value.   
+In the Statistics view, the moving average of each sensor is computed together with its standard deviation and its maximal and minimal value. 
+  
 In the Configuration view, you can select the sensors whose data require being displayed. In addition, you can schedule the acquisition as either continuous, or at a specified frequency.
 
 
