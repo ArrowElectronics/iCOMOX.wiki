@@ -1,12 +1,13 @@
 # My menu
 * [iCOMOX][iCOMOX]
-* * [iCOMOX Evaluation Kit][eval]
-  * [Quick Start][quick]
-  * [Updating Firmware][updating_firmware]
-  * [iCOMOX Firmware Source Code][firmware_code]
-  * [iCOMOX Monitor Source Code][monitor_code]
-  * [Mechanical Structure and Mounting][mechanical]
-  * [Battery Replacement][battery]
+  * [Quick Start](Quick-Start)
+  * [Connecting iCOMOX](Connecting-iCOMOX)
+  * [Flash Programmer](Flash-Programmer)
+  * [iCOMOX Monitor](Monitor)
+  * [Mechanical Structure and Mounting](Mechanical-Structure-and-Mounting)
+  * [Battery Replacement](Battery-Replacement)
+  * [Troubleshooting](Troubleshooting)
+  * [Appendix](Appendix-A)  
 
 [iCOMOX]: https://github.com/ArrowElectronics/iCOMOX/wiki
 [eval]: iCOMOX-Evaluation-Kit
