@@ -1,5 +1,5 @@
 ## The Sensor Pack  
-### The iCOMOX Sensor Pack comprises the following equipment:  
+ The iCOMOX Sensor Pack comprises the following equipment:  
 • LED indicators (1)  
 • Case (2)       
 • SD and on/off switch cover (3)      
