@@ -1,5 +1,6 @@
 # Introduction  
-iCOMOX is an open development platform for Condition Based Monitoring (CBM) of industrial equipment, assets and structures. This dual-purpose platform can be used by OEMs for prototyping CBM applications or as a ready-to-deploy solution for System Integrators (SIs) and service providers.
+The iCOMOX Data Acquisition (DA) kit enables displaying all data acquired by the kit’s sensors while performing a basic signal processing analysis. In addition, the kit displays data statistics and an acquisition plan.  
+
 
 ### Product Photo
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/3_no%20ADI.png" width="600" />
