@@ -32,5 +32,15 @@ See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of 
 [Infineon IM69D130](https://www.arrow.com/en/products/search?cat=&q=IM69D130&r=true): High-performance MEMS microphone
 
 
-# iCOMOX - Quick Start 
-Find information about the iCOMOX quick start [here](iCOMOX-Evaluation-Kit).
+# Next Steps
+* [Quick Start](Quick-Start)
+* [Updating Firmware](Updating-Firmware)
+* [iCOMOX Firmware Source Code Details](iCOMOX-Firmware-Source-Code)
+* [iCOMOX Monitor Source Code Details](iCOMOX-Monitor-Source-Code)
+* [Mechanical Structure and Mounting](Mechanical-Structure-and-Mounting)
+* [Battery Replacement](Battery-Replacement)
+
+# Reference documentation  
+* [BOM](../blob/master/board_design/COMOX-VER1-17-12-2018.xlsx)
+* [Schematics](../blob/master/board_design/Schematics-iCOMOX-Smart-Mash-REV2-13-05-2019-02.pdf)
+* [iCOMOX Product Brief](http://static6.arrow.com/aropdfconversion/62464b95c1d4716aff98912ee0d064181abe7842/iCOMOX_Product%20Brochure_May1-original.pdf)
