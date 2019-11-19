@@ -33,7 +33,7 @@ Before running the iCOMOX Data Acquisition Kit for the first time, perform the f
 9. Click Connect.  
 
   ***   
-  **Note**:After clicking the blue Connect button, the Monitor establishes communication with the iCOMOX. The Colored Status Indicator color changes, as described in the following table.  
+  **Note**: After clicking the blue Connect button, the Monitor establishes communication with the iCOMOX. The Colored Status Indicator color changes, as described in the following table.  
 
   ***  
 
