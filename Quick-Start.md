@@ -78,7 +78,11 @@ Before running the iCOMOX Data Acquisition Kit for the first time, perform the f
 
 &nbsp; &nbsp; &nbsp;  **Figure: The Monitor Communication panel**   
 
-9. In the Communication panel, select the SmartMesh option  
+9. In the Communication panel, select the SmartMesh option   
+
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+
+&nbsp; &nbsp; &nbsp;  **Figure:**  
 
 
  
