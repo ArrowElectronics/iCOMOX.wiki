@@ -72,9 +72,9 @@
         <td>Close the iCOMOX Monitor window, turn the iCOMOX off and then on again</td>   
     </tr> 
     <tr>
-        <td>Monitor Reset button does not reset the connection</td>
-        <td>Connection has to be reset manually</td>    
-        <td>Click the Monitor’s ‘Disconnect’ button, then click 'Connect’</td>   
+        <td> Monitor Reset button does not reset the connection </td>
+        <td> Connection has to be reset manually </td>    
+        <td> Click the Monitor’s ‘Disconnect’ button, then click 'Connect’ </td>   
     </tr> 
 
      <tr>
