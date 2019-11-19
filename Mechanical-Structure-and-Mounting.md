@@ -12,7 +12,7 @@
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
     
 **Figure: iCOMOX Mechanical Structure**   
-### The Mounting Kit   
+## The Mounting Kit   
 The Mounting Kit (Figure  and Table ) provides a versatile solution for mounting the iCOMOX sensor pack onto the monitored equipment.   
 
  The Mounting Kit includes the following two adaptors:   
