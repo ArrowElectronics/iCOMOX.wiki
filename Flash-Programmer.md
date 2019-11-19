@@ -41,6 +41,12 @@ c. Click Install, restart the PC and repeat the installation process from Step 1
 a. Select the ‘I agree to the license terms and conditions’ checkbox.  
 b. Click Install. The Successfully Installed window appears.  
 
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
+&nbsp; &nbsp; &nbsp;  **Figure: iCOMOX Flash Programmer Installer**   
+
+8. Click Finish to complete the installation process.  
+
+## Flashing  
 
 
