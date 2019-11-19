@@ -21,7 +21,7 @@ Before running the iCOMOX Data Acquisition Kit for the first time, perform the f
 7. From the COM port drop-down menu, select the suitable COM port (refer to step 4).  
 
   ***   
-  Note: If the COM port drop-down menu is empty, close the iCOMOX Monitor window, turn the iCOMOX off and then on again, and repeat from Step 2.   
+  **Note**: If the COM port drop-down menu is empty, close the iCOMOX Monitor window, turn the iCOMOX off and then on again, and repeat from Step 2.   
 
   ***  
 
