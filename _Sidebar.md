@@ -1,6 +1,6 @@
 # My menu
 * [iCOMOX][iCOMOX]
-* [iCOMOX Evaluation Kit][eval]
+* * [iCOMOX Evaluation Kit][eval]
   * [Quick Start][quick]
   * [Updating Firmware][updating_firmware]
   * [iCOMOX Firmware Source Code][firmware_code]
