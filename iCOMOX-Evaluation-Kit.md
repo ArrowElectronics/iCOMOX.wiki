@@ -32,3 +32,4 @@ The iCOMOX Evaluation Kit (part number [SRT-ICOMOX-KIT](https://www.arrow.com/en
 * [Schematics](../blob/master/board_design/Schematics-iCOMOX-Smart-Mash-REV2-13-05-2019-02.pdf)
 * [iCOMOX Product Brief](http://static6.arrow.com/aropdfconversion/62464b95c1d4716aff98912ee0d064181abe7842/iCOMOX_Product%20Brochure_May1-original.pdf)
 * [User Manual](../blob/master/iCOMOX%20DA%20KIT%20V3.1%20User%20Manual_Nov19.pdf)
+* [Datasheet](../blob/master/iCoMoX_DataSheet_Nov14.pdf)
