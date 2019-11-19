@@ -66,6 +66,10 @@ Before running the iCOMOX Data Acquisition Kit for the first time, perform the f
 5. Launch the iCOMOX Monitor (when installation is required, refer to the chapter 8.2 - [Monitor Installation Instructions]()). Monitor Launch can take up to 40 seconds.  
 6. In the Configuration view, select the sensor data to be acquired.  
 
+ <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+
+&nbsp; &nbsp; &nbsp;  **Figure: The Monitor Configuration Tab** 
+
 
  
 
