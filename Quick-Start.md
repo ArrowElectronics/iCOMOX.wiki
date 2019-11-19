@@ -100,7 +100,7 @@ Before running the iCOMOX Data Acquisition Kit for the first time, perform the f
 
   ***    
 
-11. Verify that the Status Bar informs that the dongle list was updated. It is normal for this process to last 20 seconds. Please refer to the [Troubleshooting]() section if it takes longer than two minutes. When the Status Bar displays “1 element”, click the drop-down menu next to the SmartMesh button, and select the mote.   
+11. Verify that the Status Bar informs that the dongle list was updated. It is normal for this process to last 20 seconds. Please refer to the [Troubleshooting](Troubleshooting) section if it takes longer than two minutes. When the Status Bar displays “1 element”, click the drop-down menu next to the SmartMesh button, and select the mote.   
 
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
