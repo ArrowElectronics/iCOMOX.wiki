@@ -92,7 +92,13 @@ Before running the iCOMOX Data Acquisition Kit for the first time, perform the f
 
 **Table: The Colored Status Indicator Color Table – SMIP Connection**  
 
-  <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
+  <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">   
+
+  ***   
+
+  **Note**: 5-10 seconds after the Colored Status Indicator turns green, the signals from the sensors appear on the plots. The green iCOMOX LED blinks repeatedly when data is transferred from the iCOMOX to the PC. When data is not transferred, the green iCOMOX LED does not blink.   
+
+  ***   
 
 
  
