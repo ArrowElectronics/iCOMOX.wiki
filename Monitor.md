@@ -99,6 +99,7 @@ The Configuration View displays the following three main functional areas:
 
 When in USB Mode, the Information View displays the following data:  
 
+
 <ul>
 <li>iCOMOX hardware information:
 <ul>
@@ -108,15 +109,18 @@ When in USB Mode, the Information View displays the following data:
 </ul>
 </li>
 </ul>
-• iCOMOX hardware information:   
-        -  Type/Edition.  
-        -  Board revision.  
-        -  MCU serial number.  
-• iCOMOX firmware information:  
-       -  Firmware release version.   
-       -  Firmware build version.  
-       -  BIT status code – Built-in test result. 0x00 means that all components passed the test successfully. Other status codes represent sensors that did not pass the test (in such case, please refer to the Troubleshooting section).  
-       -  SMIP software version – describes the SMIP component firmware version.  
+
+<ul>
+<li>iCOMOX firmware information:
+<ul>
+<li>Firmware release version. </li>
+<li>Firmware build version. </li>
+<li>BIT status code – Built-in test result. 0x00 means that all components passed the test successfully. Other status codes represent sensors that did not pass the test (in such case, please refer to the [Troubleshooting]() section).</li>
+<li>SMIP software version – describes the SMIP component firmware version.</li>
+</ul>
+</li>
+</ul>
+ 
 
 
 
