@@ -98,8 +98,20 @@ Before running the iCOMOX Data Acquisition Kit for the first time, perform the f
 
   **Note**: 5-10 seconds after the Colored Status Indicator turns green, the signals from the sensors appear on the plots. The green iCOMOX LED blinks repeatedly when data is transferred from the iCOMOX to the PC. When data is not transferred, the green iCOMOX LED does not blink.   
 
-  ***   
+  ***    
 
+11. Verify that the Status Bar informs that the dongle list was updated. It is normal for this process to last 20 seconds. Please refer to the Troubleshooting section if it takes longer than two minutes. When the Status Bar displays “1 element”, click the drop-down menu next to the SmartMesh button, and select the mote.   
+
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+
+&nbsp; &nbsp; &nbsp;  **Figure: The Monitor’s Status Bar Indication of the Dongle Recognizing the iCOMOX**  
+
+ ***   
+
+  **Note**: After a dongle has been selected, data should start flowing to the Monitor. When a message from the iCOMOX is received by the dongle, the Colored Status Indicator turns green.   
+
+  ***    
+  
 
  
 
