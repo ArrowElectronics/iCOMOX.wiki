@@ -12,7 +12,7 @@ Before running the iCOMOX Data Acquisition Kit for the first time, perform the f
 
 ### Connecting with the USB Cable  
 #### To connect with the USB cable, perform the following steps:  
-1. Turn on the iCOMOX by sliding the slide switch on the iCOMOX (see chapter 4 - [Connecting the iCOMOX Kit](Connecting-the-iCOMOX-Kit)).  
+1. Turn on the iCOMOX by sliding the slide switch on the iCOMOX (see page - [Connecting iCOMOX](Connecting-iCOMOX)).  
 2. Connect the iCOMOX to the Windows PC using the USB-C cable.  
 3. The iCOMOX LED will illuminate in orange and the board will vibrate for 2 seconds, indicating that the built-in test is in progress. Once completed, the iCOMOX LED will be illuminated in green, signaling that the iCOMOX has loaded successfully. If a hardware malfunction has been detected, the LED will illuminate in red (refer to the [Troubleshooting](Troubleshooting) section).  
 4. Launch the Device Manager and note which COM port represents the iCOMOX.  
