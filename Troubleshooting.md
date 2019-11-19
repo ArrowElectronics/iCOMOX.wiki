@@ -1,3 +1,4 @@
+**Table: Troubleshooting list**
 <table>
    <tr>
        <th> Problem </th>
