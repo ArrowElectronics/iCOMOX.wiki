@@ -53,7 +53,7 @@ Before running the iCOMOX Data Acquisition Kit for the first time, perform the f
 
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
     
-**Table: The Colored Status Indicator Color Table – USB Connection**  
+**Figure: The Monitor Live Data tab**  
 
  
 
