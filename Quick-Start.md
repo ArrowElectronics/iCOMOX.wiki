@@ -1,0 +1,1 @@
+Before running the iCOMOX Data Acquisition Kit for the first time, perform the following steps:
