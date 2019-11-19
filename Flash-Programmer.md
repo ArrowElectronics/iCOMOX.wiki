@@ -69,6 +69,57 @@ To program the Flash, perform the following steps:
 
 &nbsp; &nbsp; &nbsp;  **Figure: Removing the iCOMOX Cover**   
 
+4. Launch the iCOMOX Flash Programmer.  
+5. Click the Browse button to select the .hex file to be programmed  
 
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
+&nbsp; &nbsp; &nbsp;  **Figure: iCOMOX Flash Programmer**   
 
+  ***   
+  **Note**: For the PC to correctly recognize the iCOMOX, the FTDI driver must be installed. For installation instructions, refer to [appendix A]().    
+  
+  ***   
+
+6. Connect the iCOMOX to the PC using the USB-C cable and turn the iCOMOX on by sliding the slide switch on the iCOMOX in the direction of the LED (the direction opposing the USB-C cable).  
+
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+
+&nbsp; &nbsp; &nbsp;  **Figure: Switching the iCOMOX on**     
+
+7. Locate the BOOT and RESET buttons on the iCOMOX and perform the following sequence:  
+a. Hold down both the BOOT and the RESET buttons.   
+b. Release the RESET button  
+c. Release the BOOT button. 
+
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+
+&nbsp; &nbsp; &nbsp;  **Figure: The BOOT and the RESET Buttons**   
+
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+
+&nbsp; &nbsp; &nbsp;  **Figure: The Serial Port Drop-down menu**   
+
+8. Select the suitable COM port (USB Serial Port) from the drop-down menu and click Start. Flashing should begin.  
+ 
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+
+  **Figure: Start Flashing**   
+
+  ***   
+  **Note**: You can launch the Device Manager prior to performing this step, to verify which COM port to choose in later steps.  
+
+  ***   
+
+9. Verify that “Done” appears at the end of the status report, indicating that flashing was successful.   
+
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+
+  **Figure: “Done"**  
+  ***   
+
+  **Note**: [Section explains how to read the flash version. This method can be used to verify the flash has been successfully updated]().  
+
+  ***   
+
+10. Close Flash Programmer to free up COM port before opening iCOMOX Monitor Software.   
