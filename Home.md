@@ -34,7 +34,7 @@ See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of 
 
 # Next Steps
 * [Quick Start](Quick-Start)
-* [Updating Firmware](Updating-Firmware)
+* [Connecting iCOMOX](Connecting-iCOMOX)
 * [iCOMOX Firmware Source Code Details](iCOMOX-Firmware-Source-Code)
 * [iCOMOX Monitor Source Code Details](iCOMOX-Monitor-Source-Code)
 * [Mechanical Structure and Mounting](Mechanical-Structure-and-Mounting)
