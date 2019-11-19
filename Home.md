@@ -33,6 +33,7 @@ See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of 
 
 
 # Next Steps
+* [iCOMOX Board Layout](iCOMOX-Board-Layout)
 * [Quick Start](Quick-Start)
 * [Connecting iCOMOX](Connecting-iCOMOX)
 * [iCOMOX Firmware Source Code Details](iCOMOX-Firmware-Source-Code)
