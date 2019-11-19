@@ -3,7 +3,7 @@ Before running the iCOMOX Data Acquisition Kit for the first time, perform the f
 2. [Install the iCOMOX Monitor.](Monitor#Installing-the-iCOMOX-Monitor)  
 
   ***       
-  **Note**: For the PC to correctly recognize the iCOMOX, the FTDI driver must be installed. For FTDI driver installation instructions, refer to [Appendix A: FTDI D2XX Driver.]()  
+  **Note**: For the PC to correctly recognize the iCOMOX, the FTDI driver must be installed. For FTDI driver installation instructions, refer to [Appendix A: FTDI D2XX Driver.](Appendix-A)  
 
   ***     
 
