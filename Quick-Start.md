@@ -2,5 +2,5 @@ Before running the iCOMOX Data Acquisition Kit for the first time, perform the f
 1. To ensure that you are running the latest firmware version, start with downloading and flashing the latest firmware version. 
 2. Install the iCOMOX Monitor.  
  
-    Note: For the PC to correctly recognize the iCOMOX, the FTDI driver must be installed. For FTDI driver installation instructions, refer to Appendix A: FTDI D2XX Driver.  
+  **Note**: For the PC to correctly recognize the iCOMOX, the FTDI driver must be installed. For FTDI driver installation instructions, refer to Appendix A: FTDI D2XX Driver.  
   
