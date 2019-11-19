@@ -1,5 +1,5 @@
 # My menu
-* [iCOMOX][home]
+* [iCOMOX][iCOMOX]
 * [iCOMOX Evaluation Kit][eval]
   * [Quick Start][quick]
   * [Updating Firmware][updating_firmware]
@@ -8,7 +8,7 @@
   * [Mechanical Structure and Mounting][mechanical]
   * [Battery Replacement][battery]
 
-[home]: https://github.com/ArrowElectronics/iCOMOX/wiki
+[iCOMOX]: https://github.com/ArrowElectronics/iCOMOX/wiki
 [eval]: iCOMOX-Evaluation-Kit
 [quick]: Quick-Start
 [updating_firmware]: Updating-Firmware
