@@ -77,7 +77,7 @@
         <td> Click the Monitor’s ‘Disconnect’ button, then click 'Connect’ </td>   
     </tr> 
 
-     <tr>
+    <tr>
         <td> iCOMOX LED illuminates in red </td>
         <td rowspan="2"> Built-in test detected a hardware malfunction. Each bit in the status code represents a different sensor </td>    
         <td rowspan="2"> Contact technical support </td>   
