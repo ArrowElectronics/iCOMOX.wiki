@@ -111,6 +111,13 @@ Before running the iCOMOX Data Acquisition Kit for the first time, perform the f
   **Note**: After a dongle has been selected, data should start flowing to the Monitor. When a message from the iCOMOX is received by the dongle, the Colored Status Indicator turns green.   
 
   ***    
+
+12. The Colored Status Indicator will turn green. Verify that Status Bar indicates that packets are being received. When all packets are received a full graph can be updated. It may take several minutes until all graphs are updated and the curves are drawn.  
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+
+&nbsp; &nbsp; &nbsp;  **Figure:** 
+
+
   
 
  
