@@ -126,11 +126,11 @@ When in USB Mode, the Information View displays the following data:
  
  ***
 
-When in SmartMesh mode, information about the dongle is displayed.  
+When in SmartMesh mode, information about the dongle is displayed.   
 
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
- **Figure: In SmartMesh Mode **    
+ **Figure: In SmartMesh Mode**    
 
 ## Installing the iCOMOX Monitor  
 To install the iCOMOX Monitor, perform the following steps:  
