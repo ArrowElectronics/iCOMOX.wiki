@@ -84,6 +84,12 @@ Before running the iCOMOX Data Acquisition Kit for the first time, perform the f
 &nbsp; &nbsp; &nbsp;  **Figure:**  
 10. Click Connect.   
 
+   ***   
+
+   **Note**: After clicking the blue Connect button, an attempt to establish communication between the PC and the dongle will be initiated, and the Colored Status Indicator should turn yellow. All colors are defined in the following table.  
+
+   ***   
+
 
  
 
