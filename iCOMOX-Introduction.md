@@ -8,8 +8,9 @@ The iCOMOX DA kit (refer to Figure 1) comprises the following four components:
 * The iCOMOX Monitor SW (4) – Installed and run on a PC, provides a Graphical User Interface (GUI) for communicating with the iCOMOX. 
 
 
-### Product Photo
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/3_no%20ADI.png" width="600" />  
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
+    
+**Figure: The iCOMOX DA Kit**  
 
 After installing the iCOMOX DA Monitor and connecting the iCOMOX to the PC using the USB-C cable or the SmartMesh IP Dongle, live data from the sensors is processed, using Fast Fourier Transform, and presented on the screen.  
  
