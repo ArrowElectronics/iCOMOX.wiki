@@ -135,7 +135,7 @@ When in SmartMesh mode, information about the dongle is displayed.
 ## Installing the iCOMOX Monitor  
 To install the iCOMOX Monitor, perform the following steps:  
 1. Download the iCOMOX installer file from:  
-[http://www.shiratech-solutions.com/products/icomox/]().
+<http://www.shiratech-solutions.com/products/icomox/>.  
 2. Run the installer file to launch the installer. You may first need to uninstall an existing previous version. The Setup Wizard opens.  
 
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
@@ -172,7 +172,7 @@ To install the iCOMOX Monitor, perform the following steps:
  **Figure: iCOMOX Monitor Installer**   
 
  ***   
- **Note**: You are now ready to run iCOMOX Monitor. Refer to [Install the iCOMOX Monitor]() for more details.  
+ **Note**: You are now ready to run iCOMOX Monitor. Refer to [Install the iCOMOX Monitor](#Installing-the-iCOMOX-Monitor) for more details.  
 
   ***   
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
