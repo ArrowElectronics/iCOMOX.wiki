@@ -36,6 +36,7 @@ See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of 
 * [iCOMOX Board Layout](iCOMOX-Board-Layout)
 * [Quick Start](Quick-Start)
 * [Connecting iCOMOX](Connecting-iCOMOX)
+* [Flash Programmer](Flash-Programmer)
 * [iCOMOX Firmware Source Code Details](iCOMOX-Firmware-Source-Code)
 * [iCOMOX Monitor Source Code Details](iCOMOX-Monitor-Source-Code)
 * [Mechanical Structure and Mounting](Mechanical-Structure-and-Mounting)
