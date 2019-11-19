@@ -115,7 +115,20 @@ Before running the iCOMOX Data Acquisition Kit for the first time, perform the f
 12. The Colored Status Indicator will turn green. Verify that Status Bar indicates that packets are being received. When all packets are received a full graph can be updated. It may take several minutes until all graphs are updated and the curves are drawn.  
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
-&nbsp; &nbsp; &nbsp;  **Figure:** 
+&nbsp; &nbsp; &nbsp;  **Figure: The Monitor Live Data tab**   
+13. Verify that the panels selected in the Configuration tab display the received data and the Status Bar informs as to the received data packets. Every green iCOMOX LED blink represents a data packet which has been sent.   
+
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+
+&nbsp; &nbsp; &nbsp;  **Figure: iCOMOX Monitor**   
+
+ ***   
+
+  **Note**: The LED’s regular toggle rate can be as low as a single blink every 3 minutes, depending on the selected sensors configuration.   
+
+  ***    
+
+
 
 
   
