@@ -118,7 +118,7 @@ c. Release the BOOT button.
   **Figure: “Done"**  
   ***   
 
-  **Note**: [Section explains how to read the flash version. This method can be used to verify the flash has been successfully updated]().  
+  **Note**: [Section explains how to read the flash version. This method can be used to verify the flash has been successfully updated](Monitor#Information-view).  
 
   ***   
 
