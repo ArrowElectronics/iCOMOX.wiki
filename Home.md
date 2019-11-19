@@ -32,5 +32,5 @@ See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of 
 [Infineon IM69D130](https://www.arrow.com/en/products/search?cat=&q=IM69D130&r=true): High-performance MEMS microphone
 
 
-# iCOMOX Evaluation Kit 
-Find information about the iCOMOX Evaluation Kit [here](iCOMOX-Evaluation-Kit).
+# iCOMOX - Quick Start 
+Find information about the iCOMOX quick start [here](iCOMOX-Evaluation-Kit).
