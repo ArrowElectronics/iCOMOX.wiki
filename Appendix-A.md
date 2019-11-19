@@ -1,1 +1,5 @@
-## Appendix A: FTDI D2XX Driver
+## Appendix A: FTDI D2XX Driver  
+D2XX drivers allow the iCOMOX monitor (and other applications as well) direct access to the USB device through a DLL.    
+To install the driver from FTDI website:    
+1. Go to [https://www.ftdichip.com/Drivers/D2XX.htm]().  
+2. Press the [setup executable]() which is often found on the top-right side of the table (see Figure ).   
