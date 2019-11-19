@@ -59,7 +59,36 @@
                <li> If communication is still not re-established, close the Monitor and turn the iCOMOX off and on again </li>
             </ol>
         </td>   
-     </tr> 
+     </tr>
+     <tr>
+        <td>Monitor does not appear on the screen</td>
+        <td>The Monitor requires a great deal of memory</td>    
+        <td>Wait for the Monitor to appear.It can take up to 40 seconds to appear for the first time</td>   
+    </tr> 
+     <tr>
+        <td>Monitor COM port drop-down menu is empty. (And the refresh button doesn’t help)</td>
+        <td>USB connection was not recognized by the operating system</td>    
+        <td>Close the iCOMOX Monitor window, turn the iCOMOX off and then on again</td>   
+    </tr> 
+    <tr>
+        <td>Monitor Reset button does not reset the connection</td>
+        <td>Connection has to be reset manually</td>    
+        <td>Click the Monitor’s ‘Disconnect’ button, then click 'Connect’</td>   
+    </tr> 
+
+     <tr>
+        <td>iCOMOX LED illuminates in red</td>
+        <td rowspan="2">Built-in test detected a hardware malfunction. Each bit in the status code represents a different sensor</td>    
+        <td rowspan="2">Contact technical support</td>   
+    </tr> 
+    <tr>
+        <td>BIT status code different than 0x00</td>
+    </tr>
+     <tr>
+        <td>iCOMOX version information is not displayed in Monitor</td>
+        <td>In rare cases the iCOMOX may start transmitting this information before connecting</td>    
+        <td>Click the Monitor’s ‘Disconnect’ button, then click 'Connect’</td>   
+    </tr> 
 </table>
 
 
