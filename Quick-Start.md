@@ -16,7 +16,7 @@ Before running the iCOMOX Data Acquisition Kit for the first time, perform the f
 2. Connect the iCOMOX to the Windows PC using the USB-C cable.  
 3. The iCOMOX LED will illuminate in orange and the board will vibrate for 2 seconds, indicating that the built-in test is in progress. Once completed, the iCOMOX LED will be illuminated in green, signaling that the iCOMOX has loaded successfully. If a hardware malfunction has been detected, the LED will illuminate in red (refer to the [Troubleshooting](Troubleshooting) section).  
 4. Launch the Device Manager and note which COM port represents the iCOMOX.  
-5. Launch the iCOMOX Monitor (when installation is required, refer to chapter 8.2 -[Monitor Installation Instructions]()). Monitor Launch can take up to 40 seconds.  
+5. Launch the iCOMOX Monitor (when installation is required, refer to chapter 8.2 -[Monitor Installation Instructions](Monitor#Installing-the-iCOMOX-Monitor)). Monitor Launch can take up to 40 seconds.  
 6. In the Communication panel, select the USB communication mode.  
 7. From the COM port drop-down menu, select the suitable COM port (refer to step 4).  
 
