@@ -90,6 +90,7 @@
         <td>In rare cases the iCOMOX may start transmitting this information before connecting</td>    
         <td>Click the Monitor’s ‘Disconnect’ button, then click 'Connect’</td>   
     </tr> 
+
 </table>
 
 
