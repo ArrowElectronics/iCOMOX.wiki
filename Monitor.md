@@ -44,4 +44,66 @@ Main Window comprises the following components:
 
 ### Tab Views  
 
+The Main Window provides the following four-tab views:  
+• Live Data  
+• Statistic  
+• Configuration  
+• Information  
+### Live Data View  
+
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+
+&nbsp; &nbsp; &nbsp;  **Figure: Monitor Live Data View**    
+
+The Live Data view provides a live display of the following collected data:  
+• Axis selection  
+• Vibrations Spectrum  
+• Magnetic Field Spectrum  
+• Tachometer - Displays the motor speed, calculated by sensing the variations in the motor’s magnetic field  
+• Acoustic Spectrum  
+
+### Statistics View  
+The Statistics view displays live statistical information extracted from the acquired sensor data. The information for each axis is presented separately.  
+
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+
+ **Figure: Monitor Statistics View**   
+
+### Configuration View   
+
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+
+ **Figure: Monitor Configuration View**  
+
+The Configuration View displays the following three main functional areas:   
+• Data Acquisition - Sensor selection for data acquisition and display in the Main Window.  
+• Save to File - Enables saving currently acquired live sensor data into a log “xlsx” file.   
+
+  ***   
+  **Note**: After selecting the Save to File option, the directory for file storage must be specified by clicking Browse button. Afterwards, the required sensor data to be saved into the log file must be selected. Once this has been done, the user can click the “Start” button at any time, while the iCOMOX is connected, to start the data recording. When the user presses the “Stop” button, the system stops recording the data and saves the log file in the specified directory.   
+ 
+ ***   
+• Reset Button – Resets the iCOMOX by performing a soft reset to the ADUCM4050 MCU.   
+
+
+  ***   
+ **Note**: After resetting the iCOMOX using the Monitor Reset button, it is necessary to click ‘Disconnect’ and then ‘Connect’, to complete the reset action.  
+ 
+ ***   
+
+### Information View  
+
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+
+ **Figure: Monitor Information View**   
+
+When in USB Mode, the Information View displays the following data:  
+• iCOMOX hardware information:   
+o Type/Edition.  
+o Board revision.  
+o MCU serial number.  
+• iCOMOX firmware information:  
+o Firmware release version.  
+o Firmware build version.  
+
 
