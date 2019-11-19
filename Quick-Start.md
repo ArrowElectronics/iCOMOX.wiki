@@ -53,7 +53,9 @@ Before running the iCOMOX Data Acquisition Kit for the first time, perform the f
 
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
     
-**Figure: The Monitor Live Data tab**  
+**Figure: The Monitor Live Data tab**   
+
+11. Verify that live data is displayed, in accordance with the sensors selected in Step 8.  
 
  
 
