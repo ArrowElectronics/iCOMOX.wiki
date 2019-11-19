@@ -138,9 +138,43 @@ To install the iCOMOX Monitor, perform the following steps:
 [http://www.shiratech-solutions.com/products/icomox/]().
 2. Run the installer file to launch the installer. You may first need to uninstall an existing previous version. The Setup Wizard opens.  
 
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
+ **Figure: iCOMOX Monitor Installer**  
 
- 
+3. Click Next. The Create Application Shortcuts window opens.  
 
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
+ **Figure: iCOMOX Monitor Installer**  
+4. Select the required shortcuts and click Next. The Select Installation Folder window opens.  
 
+ <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+
+ **Figure: iCOMOX Monitor Installer**  
+
+5. Browse to the installation path on PC and click Next. The Begin Installation window opens.  
+
+ <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+
+ **Figure: iCOMOX Monitor Installer**   
+
+6. Click Install. The installation process begins.  
+
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+
+ **Figure: iCOMOX Monitor Installer**   
+
+7. When installation is completed, click Finish to complete the installation process.  
+
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+
+ **Figure: iCOMOX Monitor Installer**   
+
+ ***   
+ **Note**: You are now ready to run iCOMOX Monitor. Refer to [Install the iCOMOX Monitor]() for more details.  
+
+  ***   
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+
+ **Figure: iCOMOX Monitor Desktop icon**   
