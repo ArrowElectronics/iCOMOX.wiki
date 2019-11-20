@@ -47,6 +47,14 @@ To connect with the USB cable, perform the following steps:
            <td align="center"> <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/red.png" width="30"/> </td>
            <td> Disconnected </td>
         </tr>
+        <tr>
+           <td align="center"> <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/yellow.png" width="30"/> </td>
+           <td> Trying to establish wired communication with the iCOMOX </td>
+        </tr>
+        <tr>
+           <td align="center"> <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/green.png" width="30"/> </td>
+           <td> Wired communication established </td>
+        </tr>
  </table>  
    
   ***   
