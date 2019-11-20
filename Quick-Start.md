@@ -98,7 +98,7 @@ To connect with the SmartMesh, perform the following steps:
 10. Click Connect.  
     >**Note**: After clicking the blue Connect button, an attempt to establish communication between the PC and the dongle will be initiated, and the Colored Status Indicator should turn yellow. All colors are defined in the following table. 
  
-    **Table: The Colored Status Indicator Color Table – SMIP Connection**
+    **The Colored Status Indicator Color Table – SMIP Connection**
      <table>
         <tr>
            <th> Status Indicator Color </th>
@@ -110,18 +110,18 @@ To connect with the SmartMesh, perform the following steps:
         </tr>
         <tr>
            <td align="center"> <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/yellow.png" width="30"/> </td>
-           <td> Trying to establish wired communication with the iCOMOX </td>
+           <td> Trying to establish wireless communication with the iCOMOX </td>
         </tr>
         <tr>
            <td align="center"> <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/green.png" width="30"/> </td>
-           <td> Wired communication established </td>
+           <td> Wireless communication established </td>
         </tr>
      </table>  
   
     >**Note**: 5-10 seconds after the Colored Status Indicator turns green, the signals from the sensors appear on the plots. The green iCOMOX LED blinks repeatedly when data is transferred from the iCOMOX to the PC. When data is not transferred, the green iCOMOX LED does not blink.  
    
 
-11. Verify that the Status Bar informs that the dongle list was updated. It is normal for this process to last 20 seconds. Please refer to the [Troubleshooting](Troubleshooting) section if it takes longer than two minutes. When the Status Bar displays “1 element”, click the drop-down menu next to the SmartMesh button, and select the mote.  
+11. Verify that the Status Bar informs that the dongle list was updated. It is normal for this process to last 20 seconds. Please refer to the [Troubleshooting](Troubleshooting) page if it takes longer than two minutes. When the Status Bar displays “1 element”, click the drop-down menu next to the SmartMesh button, and select the mote.  
 
     <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200"/>
   
