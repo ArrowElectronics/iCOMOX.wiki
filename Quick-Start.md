@@ -19,11 +19,11 @@ To connect with the USB cable, perform the following steps:
 6. In the Communication panel, select the USB communication mode.  
 7. From the COM port drop-down menu, select the suitable COM port (refer to step 4).  
       
-    >**Note**: If the COM port drop-down menu is empty, close the iCOMOX Monitor window, turn the iCOMOX off and then on again, and repeat from Step 2.   
-      
-  <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    >**Note**: If the COM port drop-down menu is empty, close the iCOMOX Monitor window, turn the iCOMOX off and then on again, and repeat from Step 2.  
 
-&nbsp; &nbsp; &nbsp;  **Figure: The Monitor Configuration Tab**   
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
+
+    **Figure: The Monitor Configuration Tab**   
 
 8. Click the Configuration tab and from the Configuration view, select the sensor data to be acquired.  
 9. Click Connect.  
@@ -58,10 +58,11 @@ To connect with the USB cable, perform the following steps:
       - The Colored Status Indicator is green.   
       - The Status Bar displays the Connected to iCOMOX message.  
       - The iCOMOX green LED should repeatedly toggle on and off.  
+  
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
-    
-**Figure: The Monitor Live Data tab**   
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
+
+    **Figure: The Monitor Live Data tab**   
 
 11. Verify that live data is displayed, in accordance with the sensors selected in Step 8.  
 
@@ -75,24 +76,24 @@ To connect with the SmartMesh, perform the following steps:
 4. Launch the Device Manager. You should note four different and consecutive COM ports which represent the dongle.  
 5. Launch the iCOMOX Monitor (when installation is required, refer to the page - [Monitor Installation Instructions](Monitor)). Monitor Launch can take up to 40 seconds.  
 6. In the Configuration view, select the sensor data to be acquired.  
+  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
 
- <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
-
-&nbsp; &nbsp; &nbsp;  **Figure: The Monitor Configuration Tab**    
+    **Figure: The Monitor Configuration Tab**    
 
 7. In the Communication panel, select the USB communication mode.  
 
-8. Open the drop-down menu. Four different COM ports should appear. Select the highest numbered COM port.   
+8. Open the drop-down menu. Four different COM ports should appear. Select the highest numbered COM port.  
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
 
-&nbsp; &nbsp; &nbsp;  **Figure: The Monitor Communication panel**   
+    **Figure: The Monitor Communication panel**   
 
-9. In the Communication panel, select the SmartMesh option   
+9. In the Communication panel, select the SmartMesh option.  
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
 
-&nbsp; &nbsp; &nbsp;  **Figure:**  
+    **Figure:**  
   
 10. Click Connect.  
     >**Note**: After clicking the blue Connect button, an attempt to establish communication between the PC and the dongle will be initiated, and the Colored Status Indicator should turn yellow. All colors are defined in the following table. 
@@ -120,22 +121,23 @@ To connect with the SmartMesh, perform the following steps:
     >**Note**: 5-10 seconds after the Colored Status Indicator turns green, the signals from the sensors appear on the plots. The green iCOMOX LED blinks repeatedly when data is transferred from the iCOMOX to the PC. When data is not transferred, the green iCOMOX LED does not blink.  
    
 
-11. Verify that the Status Bar informs that the dongle list was updated. It is normal for this process to last 20 seconds. Please refer to the [Troubleshooting](Troubleshooting) section if it takes longer than two minutes. When the Status Bar displays “1 element”, click the drop-down menu next to the SmartMesh button, and select the mote.   
+11. Verify that the Status Bar informs that the dongle list was updated. It is normal for this process to last 20 seconds. Please refer to the [Troubleshooting](Troubleshooting) section if it takes longer than two minutes. When the Status Bar displays “1 element”, click the drop-down menu next to the SmartMesh button, and select the mote.  
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
-
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200"/>
+  
     **Figure: The Monitor’s Status Bar Indication of the Dongle Recognizing the iCOMOX**  
 
     >**Note**: After a dongle has been selected, data should start flowing to the Monitor. When a message from the iCOMOX is received by the dongle, the Colored Status Indicator turns green.  
 
 12. The Colored Status Indicator will turn green. Verify that Status Bar indicates that packets are being received. When all packets are received a full graph can be updated. It may take several minutes until all graphs are updated and the curves are drawn.  
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
-&nbsp; &nbsp; &nbsp;  **Figure: The Monitor Live Data tab**  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">  
+
+    **Figure: The Monitor Live Data tab**  
    
-13. Verify that the panels selected in the Configuration tab display the received data and the Status Bar informs as to the received data packets. Every green iCOMOX LED blink represents a data packet which has been sent.   
+13. Verify that the panels selected in the Configuration tab display the received data and the Status Bar informs as to the received data packets. Every green iCOMOX LED blink represents a data packet which has been sent.  
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
     **Figure: iCOMOX Monitor**  
 
