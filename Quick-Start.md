@@ -22,7 +22,7 @@ To connect with the USB cable, perform the following steps:
     >**Note**: If the COM port drop-down menu is empty, close the iCOMOX Monitor window, turn the iCOMOX off and then on again, and repeat from Step 2.  
 
 <p align="center">
-    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/The%20Monitor%20configuration%20tab1.png" width="600">
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Configuration_tab_USB.png" width="600">
     <br/>
     <b>Figure: The Monitor Configuration Tab</b>
 </p>  
@@ -61,12 +61,11 @@ To connect with the USB cable, perform the following steps:
       - The Status Bar displays the Connected to iCOMOX message.  
       - The iCOMOX green LED should repeatedly toggle on and off.  
 
-      ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/The%20Monitor%20Live%20Data%20tab.png)  
-
-
-    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
-
-    **Figure: The Monitor Live Data tab**   
+<p align="center">  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_live_data_tab_USB.png" width="500">
+    <br/>
+    <b>Figure: The Monitor Live Data tab</b>
+</p>  
 
 11. Verify that live data is displayed, in accordance with the sensors selected in Step 8.  
 
