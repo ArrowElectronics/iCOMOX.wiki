@@ -57,7 +57,7 @@ To program the Flash, perform the following steps:
 2. Detach the iCOMOX from the motor, by removing the mounting element from the back side of the iCOMOX.  
 3. Remove the 4 screws on the back of the iCOMOX to remove the iCOMOX cover.  
 
-    >**Note**: For more detailed instructions regarding the unmounting and opening of the iCOMOX, refer to Section 6: [Battery Replacement](Battery-Replacement).  
+    >**Note**: For more detailed instructions regarding the unmounting and opening of the iCOMOX, refer to page [Battery Replacement](Battery-Replacement).  
 
     <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Removing%20the%20iCOMOX%20Cover.png" width="400">                  
 
