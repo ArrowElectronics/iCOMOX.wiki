@@ -35,8 +35,8 @@ To connect with the USB cable, perform the following steps:
   | Status Indicator Color | Significance |  
   |:----------------------:|:-------------|
   |![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/red.png)| Disconnected |
-  |![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/red.png)| Trying to establish wired communication with the iCOMOX|
-  |![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/red.png)| Wired communication established |  
+  |![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/yellow.png)| Trying to establish wired communication with the iCOMOX|
+  |![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/green.png)| Wired communication established |  
 
   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
     
