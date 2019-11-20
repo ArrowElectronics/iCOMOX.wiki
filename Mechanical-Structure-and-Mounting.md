@@ -9,7 +9,7 @@
 •  Case - Cover connection screws (7)   
 • Case – Electronic card connection screw (8)    
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_mechanical_structure.jpg" width="300">
+![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_mechanical_structure.jpg)  
     
 **Figure: iCOMOX Mechanical Structure**  
    
