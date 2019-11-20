@@ -52,9 +52,8 @@ b. Click Install. The Successfully Installed window appears.
 To program the Flash, perform the following steps:  
 1. Disconnect the USB cable from the iCOMOX.  
 
-    >**Note**: After disconnecting the USB cable, make sure that the switch is off, to prevent the iCOMOX from consuming the batteries.   
-  ***   
-
+    **Note**: After disconnecting the USB cable, make sure that the switch is off, to prevent the iCOMOX from consuming the batteries.  
+  
 2. Detach the iCOMOX from the motor, by removing the mounting element from the back side of the iCOMOX.  
 3. Remove the 4 screws on the back of the iCOMOX to remove the iCOMOX cover.  
 
