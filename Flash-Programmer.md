@@ -6,31 +6,31 @@ The iCOMOX Flash Programmer Setup Wizard opens.
 
  <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
-&nbsp; &nbsp; &nbsp;  **Figure: iCOMOX Flash Programmer Installer**   
+    **Figure: iCOMOX Flash Programmer Installer**   
 
 2. Click Next. The Setup Type window opens.  
 
  <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
-&nbsp; &nbsp; &nbsp;  **Figure: iCOMOX Flash Programmer Installer**   
+    **Figure: iCOMOX Flash Programmer Installer**   
 
 3. Click Typical. The Select Installation Folder window opens.    
 
  <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
-&nbsp; &nbsp; &nbsp;  **Figure: iCOMOX Flash Programmer Installer**    
+    **Figure: iCOMOX Flash Programmer Installer**    
 
 4. Browse to the installation path on your PC and click Next. The Begin Installation window opens.   
 
  <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
-&nbsp; &nbsp; &nbsp;  **Figure: iCOMOX Flash Programmer Installer**     
+    **Figure: iCOMOX Flash Programmer Installer**     
 
 5. Click Install to begin installation. The License Terms window appears.   
 
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
-&nbsp; &nbsp; &nbsp;  **Figure: iCOMOX Flash Programmer Installer**    
+    **Figure: iCOMOX Flash Programmer Installer**    
 
 6. When additional installations are required:  
 a. Follow the relevant instructions.  
@@ -43,7 +43,7 @@ b. Click Install. The Successfully Installed window appears.
 
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
-&nbsp; &nbsp; &nbsp;  **Figure: iCOMOX Flash Programmer Installer**   
+    **Figure: iCOMOX Flash Programmer Installer**   
 
 8. Click Finish to complete the installation process.  
 
@@ -52,8 +52,7 @@ b. Click Install. The Successfully Installed window appears.
 To program the Flash, perform the following steps:  
 1. Disconnect the USB cable from the iCOMOX.  
 
-  ***  
-  **Note**: After disconnecting the USB cable, make sure that the switch is off, to prevent the iCOMOX from consuming the batteries.   
+    >**Note**: After disconnecting the USB cable, make sure that the switch is off, to prevent the iCOMOX from consuming the batteries.   
   ***   
 
 2. Detach the iCOMOX from the motor, by removing the mounting element from the back side of the iCOMOX.  
