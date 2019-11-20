@@ -32,16 +32,11 @@ To connect with the USB cable, perform the following steps:
 
 **Table: The Colored Status Indicator Color Table – USB Connection**  
 
-  <table>
-       <tr>
-          <th> Status Indicator Color </th>
-          <th> Significance </th>
-       </tr>
-       <tr>
-          <td bgcolor="red"> rgfgrdrdgfdg </td>
-          <td> Disconnected </td>
-       </tr>
-  </table>  
+  | Status Indicator Color | Significance |  
+  |:----------------------:|:-------------|
+  |![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/red.png)| Disconnected |
+  |![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/red.png)| Trying to establish wired communication with the iCOMOX|
+  |![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/red.png)| Wired communication established |  
 
   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
     
