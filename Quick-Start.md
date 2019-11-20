@@ -32,7 +32,7 @@ To connect with the USB cable, perform the following steps:
 
 
      **Table: The Colored Status Indicator Color Table – USB Connection**    
-&nbsp;&nbsp;     <table>
+     <table>
         <tr>
            <th> Status Indicator Color </th>
            <th> Significance </th>
