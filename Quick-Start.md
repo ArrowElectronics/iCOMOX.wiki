@@ -121,7 +121,7 @@ To connect with the SmartMesh, perform the following steps:
 11. Verify that the Status Bar informs that the dongle list was updated. It is normal for this process to last 20 seconds. Please refer to the [Troubleshooting](Troubleshooting) page if it takes longer than two minutes. When the Status Bar displays “1 element”, click the drop-down menu next to the SmartMesh button, and select the mote.  
 
     <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Status_bar_indication.png" width="600"/>
-<p align="center"><b>Figure: The Monitor’s Status Bar Indication of the Dongle Recognizing the iCOMOX</b></p>  
+    <p align="center"><b>Figure: The Monitor’s Status Bar Indication of the Dongle Recognizing the iCOMOX</b></p>
 
     >**Note**: After a dongle has been selected, data should start flowing to the Monitor. When a message from the iCOMOX is received by the dongle, the Colored Status Indicator turns green.  
 
