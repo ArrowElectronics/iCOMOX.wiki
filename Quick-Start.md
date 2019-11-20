@@ -31,14 +31,7 @@ To connect with the USB cable, perform the following steps:
     >**Note**: After clicking the blue Connect button, the Monitor establishes communication with the iCOMOX. The Colored Status Indicator color changes, as described in the following table.  
 
 **Table: The Colored Status Indicator Color Table – USB Connection**  
-
-  | Status Indicator Color | Significance |  
-  |:----------------------:|:-------------|
-  |![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/red.png)| Disconnected |
-  |![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/yellow.png)| Trying to establish wired communication with the iCOMOX|
-  |![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/green.png)| Wired communication established |  
-
-  <table>
+<table>
         <tr>
            <th> Status Indicator Color </th>
            <th> Significance </th>
