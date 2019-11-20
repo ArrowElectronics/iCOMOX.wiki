@@ -7,7 +7,7 @@ The iCOMOX DA kit (Figure below) comprises the following four components:
 * USB Cable (3) – Connects the iCOMOX to one of the USB ports of a PC, allowing wired communication. In addition, the USB-C cable provides the iCOMOX with its power supply (the iCOMOX can also be powered by internal batteries).
 * The iCOMOX Monitor SW (4) – Installed and run on a PC, provides a Graphical User Interface (GUI) for communicating with the iCOMOX.  
 
-    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
+    ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_DA_Kit.png)  
 
     **Figure: The iCOMOX DA Kit**  
 
