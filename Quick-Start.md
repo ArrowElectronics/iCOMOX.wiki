@@ -21,9 +21,11 @@ To connect with the USB cable, perform the following steps:
       
     >**Note**: If the COM port drop-down menu is empty, close the iCOMOX Monitor window, turn the iCOMOX off and then on again, and repeat from Step 2.  
 
-    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
-
-    **Figure: The Monitor Configuration Tab**   
+<p align="center">
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/The%20Monitor%20configuration%20tab1.png" width="600">
+    <br/>
+    <b>Figure: The Monitor Configuration Tab</b>
+</p>  
 
 8. Click the Configuration tab and from the Configuration view, select the sensor data to be acquired.  
 9. Click Connect.  
