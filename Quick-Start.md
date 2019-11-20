@@ -24,8 +24,6 @@ To connect with the USB cable, perform the following steps:
     <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Configuration_tab_USB.png">  
 
 <p align="center">
-    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Configuration_tab_USB.png">
-    <br/>
     <b>Figure: The Monitor Configuration Tab</b>
 </p>  
 
