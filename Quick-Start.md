@@ -18,10 +18,9 @@ To connect with the USB cable, perform the following steps:
 5. Launch the iCOMOX Monitor (when installation is required, refer to page -[Monitor Installation Instructions](Monitor#Installing-the-iCOMOX-Monitor)). Monitor Launch can take up to 40 seconds.  
 6. In the Communication panel, select the USB communication mode.  
 7. From the COM port drop-down menu, select the suitable COM port (refer to step 4).  
-    ***   
-    **Note**: If the COM port drop-down menu is empty, close the iCOMOX Monitor window, turn the iCOMOX off and then on again, and repeat from Step 2.   
-    ***    
-
+      
+    >**Note**: If the COM port drop-down menu is empty, close the iCOMOX Monitor window, turn the iCOMOX off and then on again, and repeat from Step 2.   
+      
   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
 &nbsp; &nbsp; &nbsp;  **Figure: The Monitor Configuration Tab**   
