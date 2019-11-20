@@ -22,10 +22,6 @@ The Mounting Kit (Figure  and Table ) provides a versatile solution for mounting
   If the Two-screw Adaptor (3) fits your equipment, you do not require the Slot Adaptor (1).  
 
 ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_mounting_kit.jpg)  
-    
-
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_mounting_kit.jpg" width="400">
-    
 **Figure: Mounting Kit Adaptors**    
 
 **Table: Mounting Kit Components**
