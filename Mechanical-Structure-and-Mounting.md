@@ -9,9 +9,10 @@
 •  Case - Cover connection screws (7)   
 • Case – Electronic card connection screw (8)    
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_mechanical_structure.jpg" width="400">
     
-**Figure: iCOMOX Mechanical Structure**   
+**Figure: iCOMOX Mechanical Structure**  
+   
 ## The Mounting Kit   
 The Mounting Kit (Figure  and Table ) provides a versatile solution for mounting the iCOMOX sensor pack onto the monitored equipment.   
 
