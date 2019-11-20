@@ -15,13 +15,13 @@ To connect the iCOMOX to the PC using the USB-C cable, perform the following ste
 
 2. Turn on the iCOMOX by sliding the slide switch on the iCOMOX in the direction of the LED (the opposite direction of the USB-C cable).  
 
-    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Switching_iCOMOX_ON.png" width="250">  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Switching_iCOMOX_ON.png" width="300">  
 
     **Figure: Switching the iCOMOX on**  
 
 3. Verify that the green iCOMOX LED is illuminated.  
 
-    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Green_LED_illuminated.png" width="400">
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Green_LED_illuminated.png" width="300">
 
     **Figure: The Green LED is illuminated**  
 
