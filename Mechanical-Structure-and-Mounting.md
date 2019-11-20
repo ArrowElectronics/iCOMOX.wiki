@@ -10,7 +10,6 @@
 • Case – Electronic card connection screw (8)    
 
 ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_mechanical_structure.jpg)  
-    
 **Figure: iCOMOX Mechanical Structure**  
    
 ## The Mounting Kit   
