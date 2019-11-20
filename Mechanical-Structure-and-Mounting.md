@@ -1,4 +1,4 @@
-## The Sensor Pack  
+# The Sensor Pack  
  The iCOMOX Sensor Pack comprises the following equipment:  
 • LED indicators (1)  
 • Case (2)       
@@ -12,7 +12,7 @@
 ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_mechanical_structure.jpg)  
 **Figure: iCOMOX Mechanical Structure**  
    
-## The Mounting Kit   
+# The Mounting Kit   
 The Mounting Kit (Figure  and Table ) provides a versatile solution for mounting the iCOMOX sensor pack onto the monitored equipment.   
 
  The Mounting Kit includes the following two adaptors:   
@@ -35,7 +35,7 @@ The Mounting Kit (Figure  and Table ) provides a versatile solution for mounting
 | 4  |  DIN EN ISO 7046-1-M4 x 10 - Z – 10N  | &nbsp; | 4 |   
 | 5  | DIN EN ISO 7046-1-M4 x 20 - Z – 20N  | &nbsp; | 2 |   
 
-## Creating an Adaptor  
+# Creating an Adaptor  
 When the supplied adaptors do not fit your equipment, you can produce an adaptor according to the dimensions of the supplied adaptor in Figure .   
    ***   
 
