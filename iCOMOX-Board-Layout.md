@@ -2,5 +2,5 @@
 
 ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Board_Layout.png)  
    
-**Figure: iCOMOX Board Layout**
+<p align="center"><b>Figure: iCOMOX Board Layout</b></p>
 
