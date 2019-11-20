@@ -37,8 +37,8 @@ The Mounting Kit (Figure  and Table ) provides a versatile solution for mounting
 # Creating an Adaptor  
 When the supplied adaptors do not fit your equipment, you can produce an adaptor according to the dimensions of the supplied adaptor in Figure.  
 
-    >**Note**: Only the 73mm distance holes are to be considered during the design. These holes are made to accommodate m4 screws.   
-  
+>**Note**: Only the 73mm distance holes are to be considered during the design. These holes are made to accommodate m4 screws.  
+
 For more information/support, contact support@shiratech-solutions.com.  
 
 ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_mounting_adaptor.jpg)  
