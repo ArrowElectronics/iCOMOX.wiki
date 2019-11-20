@@ -38,7 +38,7 @@ To connect with the USB cable, perform the following steps:
           <th> Significance </th>
        </tr>
        <tr>
-          <td color="red"> &nbsp;rgfgrdrdgfdg </td>
+          <td bgcolor="red"> &nbsp;rgfgrdrdgfdg </td>
           <td> Disconnected </td>
        </tr>
   </table>  
