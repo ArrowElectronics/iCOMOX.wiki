@@ -66,7 +66,7 @@ To program the Flash, perform the following steps:
 4. Launch the iCOMOX Flash Programmer.  
 5. Click the Browse button to select the .hex file to be programmed.  
 
-    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Flash_Programmer.png" width="400">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Flash_Programmer.png" width="500">                  
 
     **Figure: iCOMOX Flash Programmer**  
 
@@ -74,36 +74,36 @@ To program the Flash, perform the following steps:
 
 6. Connect the iCOMOX to the PC using the USB-C cable and turn the iCOMOX on by sliding the slide switch on the iCOMOX in the direction of the LED (the direction opposing the USB-C cable).  
 
-    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Switching_the_iCOMOX_on.png" width="400">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Switching_the_iCOMOX_on.png" width="300">                  
 
     **Figure: Switching the iCOMOX on**     
 
 7. Locate the BOOT and RESET buttons on the iCOMOX and perform the following sequence:  
-a. Hold down both the BOOT and the RESET buttons.   
-b. Release the RESET button  
-c. Release the BOOT button. 
+a.  Hold down both the BOOT and the RESET buttons.   
+b.  Release the RESET button  
+c.  Release the BOOT button. 
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/BOOT_and_RESET_Buttons.png" width="300">                  
 
-**Figure: The BOOT and the RESET Buttons**   
+    **Figure: The BOOT and the RESET Buttons**   
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Serial_Port_drop-down_menu.png" width="500">                  
 
-  **Figure: The Serial Port Drop-down menu**   
+    **Figure: The Serial Port Drop-down menu**   
 
 8. Select the suitable COM port (USB Serial Port) from the drop-down menu and click Start. Flashing should begin.  
  
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Start_Flashing.png" width="500">                  
 
-  **Figure: Start Flashing**  
+    **Figure: Start Flashing**  
 
     >**Note**: You can launch the Device Manager prior to performing this step, to verify which COM port to choose in later steps.  
   
 9. Verify that “Done” appears at the end of the status report, indicating that flashing was successful.   
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Done.png" width="500">                  
 
-  **Figure: “Done"**  
+    **Figure: “Done"**  
 
     >**Note**: [Section explains how to read the flash version. This method can be used to verify the flash has been successfully updated](Monitor#Information-view).  
 
