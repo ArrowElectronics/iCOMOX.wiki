@@ -12,14 +12,18 @@ The iCOMOX contains two CR2450N batteries. To replace the batteries, perform the
 
     **Figure: Removing the Thermal Conductor**  
   
-4. Remove the mounting element from the backside of the iCOMOX.    
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+4. Remove the mounting element from the backside of the iCOMOX.  
 
-**Figure: Removing the Mounting Adaptor**  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Removing_Mounting_Adaptor.png" width="300">                  
+
+    **Figure: Removing the Mounting Adaptor**  
+  
 5. Remove the four screws at the back side of the iCOMOX.  
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
-**Figure: Loosen the Screws to Open the iCOMOX**   
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Loosen_Screws_Open_iCOMOX.png" width="300">                  
+
+    **Figure: Loosen the Screws to Open the iCOMOX**  
+   
 6. Remove the yellow cover.    
 
   ***   
