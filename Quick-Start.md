@@ -84,15 +84,13 @@ To connect with the SmartMesh, perform the following steps:
 
 8. Open the drop-down menu. Four different COM ports should appear. Select the highest numbered COM port.  
 
-    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
-
-    **Figure: The Monitor Communication panel**   
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Communication_Panel.png" width="600">
+<p align="center"><b>Figure: The Monitor Communication panel</b></p>
 
 9. In the Communication panel, select the SmartMesh option.  
 
-    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
-
-    **Figure:**  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Communication_Panel_SmartMesh.png" width="600">
+<p align="center"><b>Figure: The Monitor Communication panel - SmartMesh</b></p>
   
 10. Click Connect.  
     >**Note**: After clicking the blue Connect button, an attempt to establish communication between the PC and the dongle will be initiated, and the Colored Status Indicator should turn yellow. All colors are defined in the following table. 
