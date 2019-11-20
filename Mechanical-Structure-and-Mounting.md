@@ -35,15 +35,13 @@ The Mounting Kit (Figure  and Table ) provides a versatile solution for mounting
 | 5  | DIN EN ISO 7046-1-M4 x 20 - Z – 20N  | &nbsp; | 2 |   
 
 # Creating an Adaptor  
-When the supplied adaptors do not fit your equipment, you can produce an adaptor according to the dimensions of the supplied adaptor in Figure .   
-   ***   
+When the supplied adaptors do not fit your equipment, you can produce an adaptor according to the dimensions of the supplied adaptor in Figure.  
 
-  **Note**: Only the 73mm distance holes are to be considered during the design. These holes are made to accommodate m4 screws.   
-  ***   
-For more information/support, contact [support@shiratech-solutions.com]().  
+    >**Note**: Only the 73mm distance holes are to be considered during the design. These holes are made to accommodate m4 screws.   
+  
+For more information/support, contact support@shiratech-solutions.com.  
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
-    
+![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_mounting_adaptor.jpg)  
 **Figure: The Mounting Adaptor**    
 
 
