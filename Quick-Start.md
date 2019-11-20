@@ -132,9 +132,8 @@ To connect with the SmartMesh, perform the following steps:
    
 13. Verify that the panels selected in the Configuration tab display the received data and the Status Bar informs as to the received data packets. Every green iCOMOX LED blink represents a data packet which has been sent.  
 
-    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
-
-    **Figure: iCOMOX Monitor**  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Monitor.png" width="600">                  
+    <p align="center"><b>Figure: iCOMOX Monitor</b></p>
 
     >**Note**: The LED’s regular toggle rate can be as low as a single blink every 3 minutes, depending on the selected sensors configuration.   
 
