@@ -17,6 +17,7 @@ In the Statistics view, the moving average of each sensor is computed together w
   
 In the Configuration view, you can select the sensors whose data require being displayed. In addition, you can schedule the acquisition as either continuous, or at a specified frequency.
 
+See **iCOMOX Board Layout** [here](iCOMOX-Board-Layout)  
 
 ### Further Details
 See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of product features and benefits.
