@@ -21,10 +21,10 @@ To connect with the USB cable, perform the following steps:
       
     >**Note**: If the COM port drop-down menu is empty, close the iCOMOX Monitor window, turn the iCOMOX off and then on again, and repeat from Step 2.  
 
-<div width="500" align="center">
+<div width="500">
     <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Configuration_tab_USB.png" width="500">
     <br/>
-    <b>Figure: The Monitor Configuration Tab</b>
+    <b align="center">Figure: The Monitor Configuration Tab</b>
 </div>  
 
 <p align="center">
