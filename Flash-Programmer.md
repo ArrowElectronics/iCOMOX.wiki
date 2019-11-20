@@ -4,8 +4,9 @@ To install the iCOMOX Flash Programmer, perform the following steps:
 1. Download and run the latest version of the *iCOMOX Flash Programmer* from: <https://www.shiratech-solutions.com/products/icomox/>   
 The iCOMOX Flash Programmer Setup Wizard opens.   
 
- <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
-**Figure: iCOMOX Flash Programmer Installer**   
+ <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
+
+    Figure: iCOMOX Flash Programmer Installer   
 
 2. Click Next. The Setup Type window opens.  
 
@@ -50,39 +51,32 @@ b. Click Install. The Successfully Installed window appears.
 
 To program the Flash, perform the following steps:  
 1. Disconnect the USB cable from the iCOMOX.  
-
-    **Note**: After disconnecting the USB cable, make sure that the switch is off, to prevent the iCOMOX from consuming the batteries.  
+    
+    >**Note**: After disconnecting the USB cable, make sure that the switch is off, to prevent the iCOMOX from consuming the batteries.  
   
 2. Detach the iCOMOX from the motor, by removing the mounting element from the back side of the iCOMOX.  
 3. Remove the 4 screws on the back of the iCOMOX to remove the iCOMOX cover.  
 
-  ***   
-
-  **Note**: For more detailed instructions regarding the unmounting and opening of the iCOMOX, refer to Section 6: [Battery Replacement](Battery-Replacement).  
-
-  ***   
+    >**Note**: For more detailed instructions regarding the unmounting and opening of the iCOMOX, refer to Section 6: [Battery Replacement](Battery-Replacement).  
 
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
-&nbsp; &nbsp; &nbsp;  **Figure: Removing the iCOMOX Cover**   
+ **Figure: Removing the iCOMOX Cover**   
 
 4. Launch the iCOMOX Flash Programmer.  
 5. Click the Browse button to select the .hex file to be programmed  
 
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
-&nbsp; &nbsp; &nbsp;  **Figure: iCOMOX Flash Programmer**   
+**Figure: iCOMOX Flash Programmer**  
 
-  ***   
-  **Note**: For the PC to correctly recognize the iCOMOX, the FTDI driver must be installed. For installation instructions, refer to [Appendix A](Appendix-A).    
-  
-  ***   
+    >**Note**: For the PC to correctly recognize the iCOMOX, the FTDI driver must be installed. For installation instructions, refer to [Appendix](Appendix-A).    
 
 6. Connect the iCOMOX to the PC using the USB-C cable and turn the iCOMOX on by sliding the slide switch on the iCOMOX in the direction of the LED (the direction opposing the USB-C cable).  
 
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
-&nbsp; &nbsp; &nbsp;  **Figure: Switching the iCOMOX on**     
+ **Figure: Switching the iCOMOX on**     
 
 7. Locate the BOOT and RESET buttons on the iCOMOX and perform the following sequence:  
 a. Hold down both the BOOT and the RESET buttons.   
@@ -91,32 +85,26 @@ c. Release the BOOT button.
 
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
-&nbsp; &nbsp; &nbsp;  **Figure: The BOOT and the RESET Buttons**   
+**Figure: The BOOT and the RESET Buttons**   
 
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
-&nbsp; &nbsp; &nbsp;  **Figure: The Serial Port Drop-down menu**   
+  **Figure: The Serial Port Drop-down menu**   
 
 8. Select the suitable COM port (USB Serial Port) from the drop-down menu and click Start. Flashing should begin.  
  
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
-  **Figure: Start Flashing**   
+  **Figure: Start Flashing**  
 
-  ***   
-  **Note**: You can launch the Device Manager prior to performing this step, to verify which COM port to choose in later steps.  
-
-  ***   
-
+    >**Note**: You can launch the Device Manager prior to performing this step, to verify which COM port to choose in later steps.  
+  
 9. Verify that “Done” appears at the end of the status report, indicating that flashing was successful.   
 
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
   **Figure: “Done"**  
-  ***   
 
-  **Note**: [Section explains how to read the flash version. This method can be used to verify the flash has been successfully updated](Monitor#Information-view).  
-
-  ***   
+    >**Note**: [Section explains how to read the flash version. This method can be used to verify the flash has been successfully updated](Monitor#Information-view).  
 
 10. Close Flash Programmer to free up COM port before opening iCOMOX Monitor Software.   
