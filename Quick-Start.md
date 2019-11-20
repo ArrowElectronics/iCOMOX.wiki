@@ -65,6 +65,8 @@ To connect with the USB cable, perform the following steps:
 
 11. Verify that live data is displayed, in accordance with the sensors selected in Step 8.  
 
+
+
 # Connecting with the SmartMesh  
 To connect with the SmartMesh, perform the following steps:  
 1. Connect the iCOMOX dongle to the PC to prepare for SmartMesh IP (SMIP) communications mode.   
@@ -91,13 +93,12 @@ To connect with the SmartMesh, perform the following steps:
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
 &nbsp; &nbsp; &nbsp;  **Figure:**  
-10. Click Connect.   
-
-     >**Note**: After clicking the blue Connect button, an attempt to establish communication between the PC and the dongle will be initiated, and the Colored Status Indicator should turn yellow. All colors are defined in the following table.  
+10. Click Connect.  
+ 
+    >**Note**: After clicking the blue Connect button, an attempt to establish communication between the PC and the dongle will be initiated, and the Colored Status Indicator should turn yellow. All colors are defined in the following table.  
+    
   
-
-**Table: The Colored Status Indicator Color Table – SMIP Connection**  
-
+    **Table: The Colored Status Indicator Color Table – SMIP Connection**  
      <table>
         <tr>
            <th> Status Indicator Color </th>
@@ -115,10 +116,8 @@ To connect with the SmartMesh, perform the following steps:
            <td align="center"> <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/green.png" width="30"/> </td>
            <td> Wired communication established </td>
         </tr>
-     </table>  
-
-  
-    >**Note**: 5-10 seconds after the Colored Status Indicator turns green, the signals from the sensors appear on the plots. The green iCOMOX LED blinks repeatedly when data is transferred from the iCOMOX to the PC. When data is not transferred, the green iCOMOX LED does not blink.   
+     </table>
+     >**Note**: 5-10 seconds after the Colored Status Indicator turns green, the signals from the sensors appear on the plots. The green iCOMOX LED blinks repeatedly when data is transferred from the iCOMOX to the PC. When data is not transferred, the green iCOMOX LED does not blink.   
 
 11. Verify that the Status Bar informs that the dongle list was updated. It is normal for this process to last 20 seconds. Please refer to the [Troubleshooting](Troubleshooting) section if it takes longer than two minutes. When the Status Bar displays “1 element”, click the drop-down menu next to the SmartMesh button, and select the mote.   
 
