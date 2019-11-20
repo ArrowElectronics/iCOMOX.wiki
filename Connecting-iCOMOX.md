@@ -30,7 +30,7 @@ To connect the iCOMOX to the PC using the USB-C cable, perform the following ste
 To connect the iCOMOX to the PC using SMIP, perform the following steps.  
 1. Connect the Dongle (if SmartMesh communication is required) to one of the USB ports on the PC.  
 
-    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Connecting_Dongle.png" width="300">
 
     **Figure: Connecting the Dongle**  
 
