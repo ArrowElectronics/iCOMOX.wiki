@@ -24,6 +24,8 @@ To connect with the USB cable, perform the following steps:
     <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Configuration_tab_USB.png" width="500">
     **Figure: The Monitor Configuration Tab**  
 
+<div width="500" align="center"><b>Figure: The Monitor Configuration Tab</b></div>
+
 8. Click the Configuration tab and from the Configuration view, select the sensor data to be acquired.  
 9. Click Connect.  
  
