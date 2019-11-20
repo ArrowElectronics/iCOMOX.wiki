@@ -38,8 +38,17 @@ To connect with the USB cable, perform the following steps:
   |![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/yellow.png)| Trying to establish wired communication with the iCOMOX|
   |![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/green.png)| Wired communication established |  
 
-  <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
-    
+  <table>
+        <tr>
+           <th> Status Indicator Color </th>
+           <th> Significance </th>
+        </tr>
+        <tr>
+           <td> <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/red.png" width="10"/> </td>
+           <td> Disconnected </td>
+        </tr>
+ </table>  
+   
   ***   
   **Note**: 5-10 seconds after the Colored Status Indicator in the iCOMOX Monitor Software turns green, the signals from the sensors appear on the plots. The green LED on the iCOMOX device blinks repeatedly when data is being transferred from the iCOMOX to the PC. When data is not being transferred, the green iCOMOX LED remains green during normal operation or red if the built-in self-test has failed indicating possible hardware malfunction.   
   
