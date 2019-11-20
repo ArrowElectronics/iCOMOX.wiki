@@ -5,8 +5,7 @@ To install the iCOMOX Flash Programmer, perform the following steps:
 The iCOMOX Flash Programmer Setup Wizard opens.   
 
  <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
-
-    **Figure: iCOMOX Flash Programmer Installer**   
+**Figure: iCOMOX Flash Programmer Installer**   
 
 2. Click Next. The Setup Type window opens.  
 
