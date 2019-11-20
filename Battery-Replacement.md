@@ -26,21 +26,27 @@ The iCOMOX contains two CR2450N batteries. To replace the batteries, perform the
    
 6. Remove the yellow cover.    
 
-  ***   
-**Caution**: Do not detach the SmartMesh antenna that is connected to the card.   
-  ***   
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+      ***   
+    **Caution**: Do not detach the SmartMesh antenna that is connected to the card.   
+      ***   
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Opening_iCOMOX_Yellow_Cover.png" width="300">                  
 
-**Figure: Opening the iCOMOX Yellow Cover**   
-7. Remove the screw at the middle of the electronic card to disconnect the electronic card from the cover.   
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    **Figure: Opening the iCOMOX Yellow Cover**  
+   
+7. Remove the screw at the middle of the electronic card to disconnect the electronic card from the cover.  
+   
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Removing_iCOMOX_from_Cover.png" width="300">                  
 
-**Figure: Removing the iCOMOX from the Cover**   
-8. Replace the two batteries with new CR2450N batteries.    
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    **Figure: Removing the iCOMOX from the Cover**  
+   
+8. Replace the two batteries with new CR2450N batteries.  
+    
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Removing_Batteries.png" width="300">                  
 
-**Figure: Removing the Datteries**   
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    **Figure: Removing the Batteries**  
+   
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Inserting_Batteries.png" width="300">                  
 
-**Figure: Inserting new Batteries**   
+    **Figure: Inserting new Batteries**  
+   
 9. Assemble the iCOMOX and then reinstall the iCOMOX onto the motor.  
