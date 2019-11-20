@@ -52,11 +52,8 @@ To connect with the USB cable, perform the following steps:
      </table>
 </center>  
    
-  ***   
-  **Note**: 5-10 seconds after the Colored Status Indicator in the iCOMOX Monitor Software turns green, the signals from the sensors appear on the plots. The green LED on the iCOMOX device blinks repeatedly when data is being transferred from the iCOMOX to the PC. When data is not being transferred, the green iCOMOX LED remains green during normal operation or red if the built-in self-test has failed indicating possible hardware malfunction.   
+   >**Note**: 5-10 seconds after the Colored Status Indicator in the iCOMOX Monitor Software turns green, the signals from the sensors appear on the plots. The green LED on the iCOMOX device blinks repeatedly when data is being transferred from the iCOMOX to the PC. When data is not being transferred, the green iCOMOX LED remains green during normal operation or red if the built-in self-test has failed indicating possible hardware malfunction.   
   
-  ***  
-
 10. Verify the following, which signifies that the connection has been established successfully:  
       - The Colored Status Indicator is green.   
       - The Status Bar displays the Connected to iCOMOX message.  
