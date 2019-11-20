@@ -59,7 +59,7 @@ To connect with the USB cable, perform the following steps:
       - The Status Bar displays the Connected to iCOMOX message.  
       - The iCOMOX green LED should repeatedly toggle on and off.  
 
-      <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_live_data_tab_USB.png">
+      <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_live_data_tab_USB.png" width="600">
    
 <p align="center">  
     <b>Figure: The Monitor Live Data tab</b>
