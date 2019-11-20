@@ -77,9 +77,8 @@ To connect with the SmartMesh, perform the following steps:
 5. Launch the iCOMOX Monitor (when installation is required, refer to the page - [Monitor Installation Instructions](Monitor)). Monitor Launch can take up to 40 seconds.  
 6. In the Configuration view, select the sensor data to be acquired.  
   
-    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
-
-    **Figure: The Monitor Configuration Tab**    
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Configuration_tab_SmartMesh.png" width="600">
+<p align="center"><b>Figure: The Monitor Configuration Tab</b></p>
 
 7. In the Communication panel, select the USB communication mode.  
 
