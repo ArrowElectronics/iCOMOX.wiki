@@ -1,34 +1,34 @@
 The iCOMOX Flash Programmer is a Windows utility for programming the flash memory of the iCOMOX via the USB-C port. It is based on the Cross Core Serial Flash Programmer™ by Analog Devices.   
-### Installing the iCOMOX Flash Programmer  
+# Installing the iCOMOX Flash Programmer  
 To install the iCOMOX Flash Programmer, perform the following steps:  
 1. Download and run the latest version of the *iCOMOX Flash Programmer* from: <https://www.shiratech-solutions.com/products/icomox/>   
-The iCOMOX Flash Programmer Setup Wizard opens.   
+The iCOMOX Flash Programmer Setup Wizard opens.  
 
- <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
-
-  **Figure: iCOMOX Flash Programmer Installer**   
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Flash_Programmer_Installer.png" width="400">
+    
+    **Figure: iCOMOX Flash Programmer Installer**   
 
 2. Click Next. The Setup Type window opens.  
 
- <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Flash_Programmer_Installer(setup%20type%20window%20opens).png" width="400">
 
     **Figure: iCOMOX Flash Programmer Installer**   
 
 3. Click Typical. The Select Installation Folder window opens.    
 
- <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Flash_Programmer_Installer(select%20installation%20folder).png" width="400">                  
 
-   **Figure: iCOMOX Flash Programmer Installer**    
+    **Figure: iCOMOX Flash Programmer Installer**    
 
 4. Browse to the installation path on your PC and click Next. The Begin Installation window opens.   
 
- <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Flash_Programmer_Installer(Browse%20to%20installation%20path).png" width="400">                  
 
     **Figure: iCOMOX Flash Programmer Installer**     
 
 5. Click Install to begin installation. The License Terms window appears.   
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Flash_Programmer_Installer(click%20begin%20to%20installation).png" width="400">                  
 
     **Figure: iCOMOX Flash Programmer Installer**    
 
@@ -41,13 +41,13 @@ c. Click Install, restart the PC and repeat the installation process from Step 1
 a. Select the ‘I agree to the license terms and conditions’ checkbox.  
 b. Click Install. The Successfully Installed window appears.  
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Flash_Programmer_Installer(successfully%20window).png" width="400">                  
 
     **Figure: iCOMOX Flash Programmer Installer**   
 
 8. Click Finish to complete the installation process.  
 
-## Flashing  
+# Flashing  
 
 To program the Flash, perform the following steps:  
 1. Disconnect the USB cable from the iCOMOX.  
@@ -59,24 +59,24 @@ To program the Flash, perform the following steps:
 
     >**Note**: For more detailed instructions regarding the unmounting and opening of the iCOMOX, refer to Section 6: [Battery Replacement](Battery-Replacement).  
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Removing%20the%20iCOMOX%20Cover.png" width="400">                  
 
- **Figure: Removing the iCOMOX Cover**   
+    **Figure: Removing the iCOMOX Cover**   
 
 4. Launch the iCOMOX Flash Programmer.  
-5. Click the Browse button to select the .hex file to be programmed  
+5. Click the Browse button to select the .hex file to be programmed.  
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Flash_Programmer.png" width="400">                  
 
-**Figure: iCOMOX Flash Programmer**  
+    **Figure: iCOMOX Flash Programmer**  
 
     >**Note**: For the PC to correctly recognize the iCOMOX, the FTDI driver must be installed. For installation instructions, refer to [Appendix](Appendix-A).    
 
 6. Connect the iCOMOX to the PC using the USB-C cable and turn the iCOMOX on by sliding the slide switch on the iCOMOX in the direction of the LED (the direction opposing the USB-C cable).  
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Switching_the_iCOMOX_on.png" width="400">                  
 
- **Figure: Switching the iCOMOX on**     
+    **Figure: Switching the iCOMOX on**     
 
 7. Locate the BOOT and RESET buttons on the iCOMOX and perform the following sequence:  
 a. Hold down both the BOOT and the RESET buttons.   
