@@ -44,7 +44,7 @@ To connect with the USB cable, perform the following steps:
            <th> Significance </th>
         </tr>
         <tr>
-           <td> <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/red.png" width="10"/> </td>
+           <td align="center"> <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/red.png" width="10"/> </td>
            <td> Disconnected </td>
         </tr>
  </table>  
