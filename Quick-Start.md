@@ -58,7 +58,9 @@ To connect with the USB cable, perform the following steps:
       - The Colored Status Indicator is green.   
       - The Status Bar displays the Connected to iCOMOX message.  
       - The iCOMOX green LED should repeatedly toggle on and off.  
-  
+
+      ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/The%20Monitor%20Live%20Data%20tab.png)  
+
 
     <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
 
