@@ -20,7 +20,7 @@
 <p align ="center">
    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Monitor-02.png">                  
    <br/>
-   <b>Figure: iCCOMOX Monitor</b>
+   <b>Figure: iCOMOX Monitor</b>
 </p>    
 
 <br/><br/>
@@ -47,9 +47,9 @@ Main Window comprises the following components:
 * Connect/Disconnect button to enable/disable communication (3).  
 * Colored Status Indicator (4).   
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Communication_Panel.png" width="600">                  
 
-&nbsp; &nbsp; &nbsp;  **Figure: Communication Panel**    
+**Figure: Communication Panel**    
 
 * Status Bar - Displays the following status information.  
 * Incoming data packets number and status.   
