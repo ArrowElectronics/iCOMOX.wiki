@@ -33,9 +33,11 @@
 
 ## Main Window  
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
-
-&nbsp; &nbsp; &nbsp;  **Figure: Monitor Main Window**   
+<p align ="center">
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Main_Window.png">                  
+   <br/>
+   <b>Figure: Monitor Main Window</b>
+</P>
 
 Main Window comprises the following components:  
 * Top Menu Bar – Displays the File – Exit and Help – About tabs.  
