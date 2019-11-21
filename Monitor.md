@@ -27,32 +27,31 @@
 &nbsp; &nbsp; &nbsp;  **Figure: Monitor Main Window**   
 
 Main Window comprises the following components:  
-• Top Menu Bar – Displays the File – Exit and Help – About tabs.  
-• Communication Panel - contains the following features:  
-• Wireless or wired communication selection (1).  
-   &nbsp; 
-    • USB  
-   &nbsp; 
-    • SmartMesh (SMIP)  
-• Drop down menu for the COM port selection of the iCOMOX USB Manager or SmartMesh (SMIP) mote selection (2).   
-• Connect/Disconnect button to enable/disable communication (3).  
-• Colored Status Indicator (4).   
+* Top Menu Bar – Displays the File – Exit and Help – About tabs.  
+* Communication Panel - contains the following features:  
+* Wireless or wired communication selection (1).  
+    * USB  
+    * SmartMesh (SMIP)  
+* Drop down menu for the COM port selection of the iCOMOX USB Manager or SmartMesh (SMIP) mote selection (2).   
+* Connect/Disconnect button to enable/disable communication (3).  
+* Colored Status Indicator (4).   
 
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
 &nbsp; &nbsp; &nbsp;  **Figure: Communication Panel**    
 
-• Status Bar - Displays the following status information.  
-• Incoming data packets number and status.   
-• SmartMesh devices connection status.  
+* Status Bar - Displays the following status information.  
+* Incoming data packets number and status.   
+* SmartMesh devices connection status.  
 
-### Tab Views  
+## Tab Views  
 
 The Main Window provides the following four-tab views:  
-• Live Data  
-• Statistic  
-• Configuration  
-• Information  
+* Live Data  
+* Statistic  
+* Configuration  
+* Information  
+  
 ### Live Data View  
 
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
@@ -60,13 +59,14 @@ The Main Window provides the following four-tab views:
 &nbsp; &nbsp; &nbsp;  **Figure: Monitor Live Data View**    
 
 The Live Data view provides a live display of the following collected data:  
-• Axis selection  
-• Vibrations Spectrum  
-• Magnetic Field Spectrum  
-• Tachometer - Displays the motor speed, calculated by sensing the variations in the motor’s magnetic field  
-• Acoustic Spectrum  
+* Axis selection  
+* Vibrations Spectrum  
+* Magnetic Field Spectrum  
+* Tachometer - Displays the motor speed, calculated by sensing the variations in the motor’s magnetic field  
+* Acoustic Spectrum  
 
 ### Statistics View  
+  
 The Statistics view displays live statistical information extracted from the acquired sensor data. The information for each axis is presented separately.  
 
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
@@ -80,21 +80,13 @@ The Statistics view displays live statistical information extracted from the acq
  **Figure: Monitor Configuration View**  
 
 The Configuration View displays the following three main functional areas:   
-• Data Acquisition - Sensor selection for data acquisition and display in the Main Window.  
-• Save to File - Enables saving currently acquired live sensor data into a log “xlsx” file.   
-
-  ***   
-  **Note**: After selecting the Save to File option, the directory for file storage must be specified by clicking Browse button. Afterwards, the required sensor data to be saved into the log file must be selected. Once this has been done, the user can click the “Start” button at any time, while the iCOMOX is connected, to start the data recording. When the user presses the “Stop” button, the system stops recording the data and saves the log file in the specified directory.   
+* Data Acquisition - Sensor selection for data acquisition and display in the Main Window.  
+* Save to File - Enables saving currently acquired live sensor data into a log “xlsx” file.  
+    >**Note**: After selecting the Save to File option, the directory for file storage must be specified by clicking Browse button. Afterwards, the required sensor data to be saved into the log file must be selected. Once this has been done, the user can click the “Start” button at any time, while the iCOMOX is connected, to start the data recording. When the user presses the “Stop” button, the system stops recording the data and saves the log file in the specified directory.   
+  
+* Reset Button – Resets the iCOMOX by performing a soft reset to the ADUCM4050 MCU.  
+    >**Note**: After resetting the iCOMOX using the Monitor Reset button, it is necessary to click ‘Disconnect’ and then ‘Connect’, to complete the reset action.  
  
- ***   
-• Reset Button – Resets the iCOMOX by performing a soft reset to the ADUCM4050 MCU.   
-
-
-  ***   
- **Note**: After resetting the iCOMOX using the Monitor Reset button, it is necessary to click ‘Disconnect’ and then ‘Connect’, to complete the reset action.  
- 
- ***   
-
 ### Information View  
 
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
@@ -102,34 +94,21 @@ The Configuration View displays the following three main functional areas:
  **Figure: Monitor Information View**   
 
 When in USB Mode, the Information View displays the following data:  
-
-
-<ul>
-<li>iCOMOX hardware information:
-<ul>
-<li>Type/Edition. </li>
-<li>Board revision.</li>
-<li>MCU serial number.</li>
-</ul>
-</li>
-</ul>
-
-<ul>
-<li>iCOMOX firmware information:
-<ul>
-<li>Firmware release version. </li>
-<li>Firmware build version. </li>
-<li>BIT status code – Built-in test result. 0x00 means that all components passed the test successfully. Other status codes represent sensors that did not pass the test (in such case, please refer to the <a href="https://github.com/ArrowElectronics/iCOMOX/wiki/Troubleshooting"> Troubleshooting </a> page).</li>
-<li>SMIP software version – describes the SMIP component firmware version.</li>
-</ul>
-</li>
-</ul>
-
- ***   
-  **Note**: In rare cases the iCOMOX may start transmitting this information before connecting. Simply click ‘Disconnect’ and then ‘Connect’ in the iCOMOX Monitor software, to complete the reset action.  
  
- ***
+* iCOMOX hardware information:  
+    * Type/Edition  
+    * Board revision  
+    * MCU serial number  
+* iCOMOX firmware information:  
+    * Firmware release version  
+    * Firmware build version  
+    * **BIT status code** – Built-in test result. 0x00 means that all components passed the test successfully. Other status codes represent sensors that did not pass the test (in such case, please refer to the [Troubleshooting](Troubleshooting) page)  
+    * SMIP software version – describes the SMIP component firmware version  
 
+      >**Note**: In rare cases the iCOMOX may start transmitting this information before connecting. Simply click ‘Disconnect’ and then ‘Connect’ in the iCOMOX Monitor software, to complete the reset action.  
+ 
+<br/>
+ 
 When in SmartMesh mode, information about the dongle is displayed.   
 
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
