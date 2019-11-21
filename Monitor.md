@@ -1,7 +1,7 @@
 # Overview   
 
 <p align ="center">
-   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Monitor_GUI.png">                  
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Monitor_GUI.png" width="700">                  
    <br/>
    <b>Figure: iCOMOX Monitor GUI</b>
 </p>
