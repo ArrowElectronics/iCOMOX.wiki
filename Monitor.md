@@ -47,9 +47,11 @@ Main Window comprises the following components:
 * Connect/Disconnect button to enable/disable communication (3).  
 * Colored Status Indicator (4).   
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Communication_Panel.png" width="600">                  
-
-**Figure: Communication Panel**    
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Communication_Panel.png" width="600">
+   <br/>                  
+   <b>Figure: Communication Panel</b>
+</p>
 
 * Status Bar - Displays the following status information.  
 * Incoming data packets number and status.   
@@ -65,9 +67,11 @@ The Main Window provides the following four-tab views:
   
 ### Live Data View  
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
-
-&nbsp; &nbsp; &nbsp;  **Figure: Monitor Live Data View**    
+<p align="center">
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Live_Data_View.png" width="550">                  
+    <br/>
+    <b>Figure: Monitor Live Data View</b>
+</p>
 
 The Live Data view provides a live display of the following collected data:  
 * Axis selection  
@@ -80,15 +84,20 @@ The Live Data view provides a live display of the following collected data:
   
 The Statistics view displays live statistical information extracted from the acquired sensor data. The information for each axis is presented separately.  
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
-
- **Figure: Monitor Statistics View**   
+<p align="center">
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Statistics_View.png" width="550">                  
+    <br/>
+    <b>Figure: Monitor Statistics View</b>
+</p>
 
 ### Configuration View   
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Conifguration_View.png">                  
-
- **Figure: Monitor Configuration View**  
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Conifguration_View.png">                  
+   <br/>
+   <b>Figure: Monitor Configuration View</b>
+</p>
+  
 
 The Configuration View displays the following three main functional areas:   
 * Data Acquisition - Sensor selection for data acquisition and display in the Main Window.  
@@ -100,9 +109,11 @@ The Configuration View displays the following three main functional areas:
  
 ### Information View  
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
-
- **Figure: Monitor Information View**   
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Information_View.png" width="550">                  
+   <br/>
+   <b>Figure: Monitor Information View</b>
+</p>
 
 When in USB Mode, the Information View displays the following data:  
  
@@ -122,9 +133,11 @@ When in USB Mode, the Information View displays the following data:
  
 When in SmartMesh mode, information about the dongle is displayed.   
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
-
- **Figure: In SmartMesh Mode**    
+<p align="center">
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Smartmesh_Mode.png" width="550">                  
+   <br/>
+   <b>Figure: In SmartMesh Mode</b>
+</p>
 
 # Installing the iCOMOX Monitor  
  
@@ -135,7 +148,8 @@ To install the iCOMOX Monitor, perform the following steps:
 
     <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Monitor_Installer.png" width="400">                  
 
-    **Figure: iCOMOX Monitor Installer**  
+    **Figure: iCOMOX Monitor Installer**
+
 
 3. Click Next. The Create Application Shortcuts window opens.  
 
