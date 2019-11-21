@@ -177,10 +177,10 @@ To install the iCOMOX Monitor, perform the following steps:
 
     **Figure: iCOMOX Monitor Installer**   
 
- 
->**Note**: You are now ready to run iCOMOX Monitor. Refer to [Install the iCOMOX Monitor](#Installing-the-iCOMOX-Monitor) for more details.  
+    <br/>
 
-  
-    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Monitor_Desktop_icon.png" width="400">                  
+    >**Note**: You are now ready to run iCOMOX Monitor. Refer to [Install the iCOMOX Monitor](#Installing-the-iCOMOX-Monitor) for more details.  
+
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Monitor_Desktop_icon.png" width="400">
 
     **Figure: iCOMOX Monitor Desktop icon**   
