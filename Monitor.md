@@ -86,7 +86,7 @@ The Statistics view displays live statistical information extracted from the acq
 
 ### Configuration View   
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Conifguration_View.png">                  
 
  **Figure: Monitor Configuration View**  
 
