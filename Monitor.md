@@ -23,9 +23,13 @@
    <b>Figure: iCCOMOX Monitor</b>
 </p>    
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+<br/><br/>
 
-&nbsp; &nbsp; &nbsp;  **Figure:**      
+<p align ="center">
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Overview-01.png">                  
+   <br/>
+   <b>Figure: Monitor Overview</b>
+</p>      
 
 ## Main Window  
 
