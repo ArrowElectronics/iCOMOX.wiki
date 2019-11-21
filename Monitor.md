@@ -1,8 +1,5 @@
 # Overview   
 
-![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Monitor_GUI.png)  
-
-
 <p align ="center">
    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Monitor_GUI.png">                  
    <br/>
