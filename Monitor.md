@@ -1,16 +1,20 @@
-## Overview   
+# Overview   
 
- <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+<p align ="center">
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Monitor_GUI.png">                  
+   <br/>
+   <b>Figure: iCOMOX Monitor GUI</b>
+</p>
 
-&nbsp; &nbsp; &nbsp;  **Figure: iCOMOX Monitor GUI**   
+<p align ="center">
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Overview.png">                  
+   <br/>
+   <b>Figure: Monitor Overview</b>
+</p>    
 
- <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Monitor-02.png">                  
 
-&nbsp; &nbsp; &nbsp;  **Figure: Monitor Overview**    
-
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
-
-&nbsp; &nbsp; &nbsp;  **Figure: iCCOMOX Monitor**    
+**Figure: iCCOMOX Monitor**    
 
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
@@ -132,49 +136,51 @@ When in SmartMesh mode, information about the dongle is displayed.
 
  **Figure: In SmartMesh Mode**    
 
-## Installing the iCOMOX Monitor  
+# Installing the iCOMOX Monitor  
+ 
 To install the iCOMOX Monitor, perform the following steps:  
 1. Download the iCOMOX installer file from:  
 <http://www.shiratech-solutions.com/products/icomox/>.  
 2. Run the installer file to launch the installer. You may first need to uninstall an existing previous version. The Setup Wizard opens.  
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Monitor_Installer.png" width="400">                  
 
- **Figure: iCOMOX Monitor Installer**  
+    **Figure: iCOMOX Monitor Installer**  
 
 3. Click Next. The Create Application Shortcuts window opens.  
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Monitor_Installer(create%20application%20shortcut).png" width="400">                  
 
- **Figure: iCOMOX Monitor Installer**  
+    **Figure: iCOMOX Monitor Installer**  
+  
 4. Select the required shortcuts and click Next. The Select Installation Folder window opens.  
 
- <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Monitor_Installer(select%20installation%20folder).png" width="400">                  
 
- **Figure: iCOMOX Monitor Installer**  
+    **Figure: iCOMOX Monitor Installer**  
 
 5. Browse to the installation path on PC and click Next. The Begin Installation window opens.  
 
- <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Monitor_Installer(begin%20installation).png" width="400">                  
 
- **Figure: iCOMOX Monitor Installer**   
+    **Figure: iCOMOX Monitor Installer**   
 
 6. Click Install. The installation process begins.  
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Monitor_Installer(Installing%20iCOMOX%20Monitor).png" width="400">                  
 
- **Figure: iCOMOX Monitor Installer**   
+    **Figure: iCOMOX Monitor Installer**   
 
 7. When installation is completed, click Finish to complete the installation process.  
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Monitor_Installer(Thank%20you).png" width="400">                  
 
- **Figure: iCOMOX Monitor Installer**   
+    **Figure: iCOMOX Monitor Installer**   
 
- ***   
- **Note**: You are now ready to run iCOMOX Monitor. Refer to [Install the iCOMOX Monitor](#Installing-the-iCOMOX-Monitor) for more details.  
+ 
+>**Note**: You are now ready to run iCOMOX Monitor. Refer to [Install the iCOMOX Monitor](#Installing-the-iCOMOX-Monitor) for more details.  
 
-  ***   
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
+  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Monitor_Desktop_icon.png" width="400">                  
 
- **Figure: iCOMOX Monitor Desktop icon**   
+    **Figure: iCOMOX Monitor Desktop icon**   
