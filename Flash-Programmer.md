@@ -105,6 +105,6 @@ c.  Release the BOOT button.
 
     **Figure: “Done"**  
 
-    >**Note**: [Section explains how to read the flash version. This method can be used to verify the flash has been successfully updated](Monitor#Information-view).  
+    >**Note**: [Page explains how to read the flash version. This method can be used to verify the flash has been successfully updated](Monitor#Information-view).  
 
 10. Close Flash Programmer to free up COM port before opening iCOMOX Monitor Software.   
