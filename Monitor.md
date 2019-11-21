@@ -6,6 +6,8 @@
    <b>Figure: iCOMOX Monitor GUI</b>
 </p>
 
+<br/>
+
 <p align ="center">
    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Overview.png">                  
    <br/>
