@@ -15,9 +15,13 @@
    <b>Figure: Monitor Overview</b>
 </p>    
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Monitor-02.png">                  
+<br/><br/>
 
-**Figure: iCCOMOX Monitor**    
+<p align ="center">
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Monitor-02.png">                  
+   <br/>
+   <b>Figure: iCCOMOX Monitor</b>
+</p>    
 
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">                  
 
