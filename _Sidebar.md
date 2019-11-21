@@ -1,6 +1,6 @@
 # My menu
 * [iCOMOX][iCOMOX]
-  * [iCOMOX Board Layout]()
+  * [iCOMOX Board Layout](iCOMOX-Board-Layout)
   * [Quick Start](Quick-Start)
   * [Connecting iCOMOX](Connecting-iCOMOX)
   * [Flash Programmer](Flash-Programmer)
