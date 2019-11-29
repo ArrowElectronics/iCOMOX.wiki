@@ -6,6 +6,6 @@ To install the driver from FTDI website:
 
 ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/FTDI_D2XX_Driver.png)  
    
- <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/FTDI_D2XX_Driver.png">                  
-
-&nbsp; &nbsp; &nbsp;  **Figure: Setup Executable FTDI D2XX Driver**    
+<p align="center">
+    <b>Figure: Setup Executable FTDI D2XX Driver</b>
+</p>
