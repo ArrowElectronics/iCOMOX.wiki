@@ -1,4 +1,5 @@
-# Introduction  
+# iCOMOX: Intelligent Condition Monitoring Box  
+
 The iCOMOX Data Acquisition (DA) kit enables displaying all data acquired by the kit’s sensors while performing a basic signal processing analysis. In addition, the kit displays data statistics and an acquisition plan.  
 <br/> 
 The iCOMOX DA kit (Figure below) comprises the following four components:  
