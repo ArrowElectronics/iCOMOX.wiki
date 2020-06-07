@@ -1,4 +1,4 @@
-See **iCOMOX Board Layout** [here](iCOMOX-Board-Layout)  
+The iCOMOX SmartMesh IP can send sensor data to the iCOMOX Monitor GUI Software in two ways, either via USB or through a SmartMesh IP connection. Details of the product are below.
 
 ### Further Details
 See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of product features and benefits.
