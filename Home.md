@@ -26,4 +26,4 @@ Click on the link the corresponds to your product.
 
 
 ## Reference documentation  
-* [User Manual](../blob/master/iCOMOX%20DA%20KIT%20V3.1%20User%20Manual_Nov19.pdf)
+* [User Manual](../blob/master/iCOMOX User Manual release 2.7.pdf)
