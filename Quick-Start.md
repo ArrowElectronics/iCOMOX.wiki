@@ -1,4 +1,6 @@
-# Introduction  
+# Quick Start Guide
+The first step in using any iCOMOX product is to confirm the sensors are capturing and reporting data. All products have a USB connection and can be easily verified in this way. There are further instructions for other connectivity options at the end of this page.
+
 Before running the iCOMOX Data Acquisition Kit for the first time, perform the following steps:  
 1. To ensure that you are running the latest firmware version, start with [downloading and flashing the latest firmware version](Flash-Programmer). 
 2. [Install the iCOMOX Monitor](Monitor#Installing-the-iCOMOX-Monitor).  
