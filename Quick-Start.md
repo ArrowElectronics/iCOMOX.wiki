@@ -70,7 +70,7 @@ To connect with the USB cable, perform the following steps:
 
 
 
-# Using other connectivity besides USB.
+# Extending iCOMOX connectivity beyond USB.
 Depending on the type of product you have, click on the following link to proceed with further instructions to configure the connection.
 * [iCOMOX SmartMesh IP](SmartMesh-IP-Connectivity)
 * [iCOMOX NB-IOT](NB-IOT-Connectivity)
