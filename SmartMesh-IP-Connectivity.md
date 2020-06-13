@@ -1,0 +1,1 @@
+See the [User Manual](../blob/master/iCOMOX%20User%20Manual%20release%202.7.pdf) for further instruction for SmartMesh IP configuration.
