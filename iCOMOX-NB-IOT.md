@@ -11,8 +11,10 @@ See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of 
 [Analog Devices ADuCM4050](https://www.arrow.com/en/products/search?cat=&q=ADuCM4050&r=true): Ultra low power ARM® Cortex®-M4F MCU with integrated power management  
 
 
-
+<p><p><p><p><p>
 ANION: Please update featured products. Please fix board layout link below. Find correct one for NB IOT product.
+<p><p><p><p><p>
+
 
 <p align="center"><b>Figure: iCOMOX Board Layout</b></p>
 ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Board_Layout.png)  
