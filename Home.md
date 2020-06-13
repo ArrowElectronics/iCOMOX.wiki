@@ -26,4 +26,4 @@ Click on the link the corresponds to your product.
 
 
 ## Reference documentation  
-* [User Manual](../blob/master/iCOMOX User Manual release 2.7.pdf)
+* [User Manual](../blob/master/iCOMOX%20User%20Manual%20release%202.7.pdf)
