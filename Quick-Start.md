@@ -1,4 +1,4 @@
-# Quick Start Guide
+# Introduction
 The first step in using any iCOMOX product is to confirm the sensors are capturing and reporting data. All products have a USB connection and can be easily verified in this way. There are further instructions for other connectivity options at the end of this page.
 
 Before running the iCOMOX Data Acquisition Kit for the first time, perform the following steps:  
