@@ -4,6 +4,16 @@ The iCOMOX SmartMesh IP can send sensor data to the iCOMOX Monitor GUI Software 
 
 Details of the product are below.
 
+The iCOMOX DA kit (Figure below) comprises the following four components:  
+* iCOMOX (1) – Mounted on the monitored equipment.
+* iCOMOX Dongle (2) – Connects to a PC USB port, providing wireless communication with the iCOMOX.
+* USB Cable (3) – Connects the iCOMOX to one of the USB ports of a PC, allowing wired communication. In addition, the USB-C cable provides the iCOMOX with its power supply (the iCOMOX can also be powered by internal batteries).
+* The iCOMOX Monitor SW (4) – Installed and run on a PC, provides a Graphical User Interface (GUI) for communicating with the iCOMOX.  
+
+    ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_DA_Kit.png)  
+
+    <p align="center"><b>Figure: The iCOMOX DA Kit</b></p>
+
 ### Further Details
 See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of product features and benefits.
 
