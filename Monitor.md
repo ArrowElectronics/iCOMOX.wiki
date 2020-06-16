@@ -50,7 +50,7 @@ Main Window comprises the following components:
 * Colored Status Indicator (4).   
 
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Communication_Panel.png" width="600">
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Communication_Panel.PNG" width="600">
    <br/>                  
    <b>Figure: Communication Panel</b>
 </p>
@@ -70,7 +70,7 @@ The Main Window provides the following four-tab views:
 ### Live Data View  
 
 <p align="center">
-    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Live_Data_View.png" width="550">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Live_Data_View.PNG" width="550">                  
     <br/>
     <b>Figure: Monitor Live Data View</b>
 </p>
@@ -87,7 +87,7 @@ The Live Data view provides a live display of the following collected data:
 The Statistics view displays live statistical information extracted from the acquired sensor data. The information for each axis is presented separately.  
 
 <p align="center">
-    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Statistics_View.png" width="550">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Statistics_View.PNG" width="550">                  
     <br/>
     <b>Figure: Monitor Statistics View</b>
 </p>
@@ -95,7 +95,7 @@ The Statistics view displays live statistical information extracted from the acq
 ### Configuration View   
 
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Conifguration_View.png">                  
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Conifguration_View.PNG">                  
    <br/>
    <b>Figure: Monitor Configuration View</b>
 </p>
@@ -112,7 +112,7 @@ The Configuration View displays the following three main functional areas:
 ### Information View  
 
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Information_View.png" width="550">                  
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Information_View.PNG" width="550">                  
    <br/>
    <b>Figure: Monitor Information View</b>
 </p>
