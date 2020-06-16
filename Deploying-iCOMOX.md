@@ -1,13 +1,18 @@
 # Introduction
-iCOMOX is an open development platform which includes working application code that may be modified for custom user applications.
+iCOMOX is an open development platform which includes working iCOMOX device firmware and iCOMOX Monitor GUI software which communicate with each other by use of an Application Programming Interface (API) which is contained in an Software Development Kit (SDK). The SDK enables deployment of custom user applications.
 
-The iCOMOX device firmware and iCOMOX Monitor GUI software communicate with each other by use of an Application Programming Interface (API).
+The SDK can be downloaded [here](http://www.shiratech-solutions.com/products/icomox/). The package contains:
+* iCOMOX firmware source code
+* iCOMOX Monitor GUI sofware
+* iCOMOX SDK Manual
+
+This wiki page covers the basic concepts of the SDK and the iCOMOX SDK Manual should be referenced for further detail.
 
 # iCOMOX Firmware
 
-The iCOMOX device has an ADUCM4050 ARM M4F microcontroller. The software is written in C and includes a project created using the [CrossCore Embedded Studio IDE](https://www.analog.com/en/design-center/evaluation-hardware-and-software/software/adswt-cces.html#software-overview) and the [ICE-2000 emulator](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/emulators.html#eb-overview) by Analog Devices.
+The iCOMOX device uses an ADUCM4050 ARM M4F microcontroller. The embedded firmware is written in C and includes a project created using the [CrossCore Embedded Studio IDE](https://www.analog.com/en/design-center/evaluation-hardware-and-software/software/adswt-cces.html#software-overview) and the [ICE-2000 emulator](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/emulators.html#eb-overview) by Analog Devices.
 
-To modify the iCOMOX firmware, download the source code from http://www.shiratech-solutions.com/products/icomox/ and follow these instructions to create your own Hex file:
+
 
 # iCOMOX Monitor GUI Software
 The iCOMOX Monitor GUI Software is written in Python and can be targeted for Windows, MAC OS X, among others. The environment can be downloaded [here](https://www.python.org) and includes an IDE. But the iCOMOX Monitor GUI project was created using the [PyCharm](https://www.jetbrains.com/pycharm/) IDE which supports further features and is supported on Windows, MacOS oder Linux. 
