@@ -2,7 +2,7 @@
 
 <br/>
 <p align ="center">
-   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Monitor_GUI.png">                  
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_overview1.PNG">                  
    <br/>
    <b>Figure: iCOMOX Monitor GUI</b>
 </p>
@@ -10,7 +10,7 @@
 <br/><br/>
 
 <p align ="center">
-   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Overview.png">                  
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_overview1.PNG">                  
    <br/>
    <b>Figure: Monitor Overview</b>
 </p>    
@@ -18,7 +18,7 @@
 <br/><br/>
 
 <p align ="center">
-   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Monitor-02.png">                  
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_overview3.PNG">                  
    <br/>
    <b>Figure: iCOMOX Monitor</b>
 </p>    
@@ -26,11 +26,28 @@
 <br/><br/>
 
 <p align ="center">
-   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Overview-01.png">                  
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_overview4.PNG">                  
    <br/>
    <b>Figure: Monitor Overview</b>
 </p>      
 
+<br/><br/>
+
+<p align ="center">
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_overview5.PNG">                  
+   <br/>
+   <b>Figure: Monitor Overview</b>
+</p>
+
+<br/><br/>
+
+<p align ="center">
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_overview6.PNG">                  
+   <br/>
+   <b>Figure: Monitor Overview</b>
+</p>  
+
+  
 ## Main Window  
 
 <p align ="center">
