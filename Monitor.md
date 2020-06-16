@@ -59,7 +59,7 @@ Main Window comprises the following components:
     * Connected client name and ID (7).  
 
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Communication_Panel.PNG" width="600">
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Communication_Panel.PNG" width="650">
    <br/>                  
    <b>Figure: Communication Panel</b>
 </p>
@@ -140,7 +140,7 @@ The Configuration View displays the following three main functional areas:
 ### Information View  
 
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Information_View.PNG" width="550">                  
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Information_View.PNG" width="600">                  
    <br/>
    <b>Figure: Monitor Information View</b>
 </p>
@@ -187,7 +187,7 @@ The Configuration View displays the following functionalities:
 ### Clients View  
 
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Clients_View.PNG" width="550">                  
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Clients_View.PNG" width="600">                  
    <br/>
    <b>Figure: Monitor Clients View</b>
 </p>
