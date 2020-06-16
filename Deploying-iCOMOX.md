@@ -1,11 +1,11 @@
-#Introduction
+# Introduction
 iCOMOX is an open development platform which includes working application code. This code can also be modified for specific user applications.
 
 The iCOMOX device has an ADUCM4050 ARM M4F microcontroller. The software is written in C and includes a project created using the [CrossCore Embedded Studio IDE](https://www.analog.com/en/design-center/evaluation-hardware-and-software/software/adswt-cces.html#software-overview) and the [ICE-2000 emulator](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/emulators.html#eb-overview) by Analog Devices.
 
 The iCOMOX Monitor GUI Software is written in Python and 
 
-#iCOMOX Firmware
+# iCOMOX Firmware
 To modify the iCOMOX firmware, download the source code from http://www.shiratech-solutions.com/products/icomox/ and follow these instructions to create your own Hex file:
 
 
