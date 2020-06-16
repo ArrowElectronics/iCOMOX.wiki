@@ -3,46 +3,37 @@
 <br/>
 <p align ="center">
    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_overview1.PNG">                  
-   <br/>
-   <b>Figure: iCOMOX Monitor GUI</b>
 </p>
 
 <br/><br/>
 
 <p align ="center">
    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_overview1.PNG">                  
-   <br/>
-   <b>Figure: Monitor Overview</b>
 </p>    
 
 <br/><br/>
 
 <p align ="center">
    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_overview3.PNG">                  
-   <br/>
-   <b>Figure: iCOMOX Monitor</b>
 </p>    
 
 <br/><br/>
 
 <p align ="center">
    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_overview4.PNG">                  
-   <br/>
-   <b>Figure: Monitor Overview</b>
 </p>      
 
 <br/><br/>
 
 <p align ="center">
    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_overview5.PNG">                  
-   <br/>
-   <b>Figure: Monitor Overview</b>
 </p>
 
 <br/><br/>
 
 <p align ="center">
    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_overview6.PNG">                  
+   <br/>
    <br/>
    <b>Figure: Monitor Overview</b>
 </p>  
