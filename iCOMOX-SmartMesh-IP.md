@@ -18,10 +18,6 @@ The iCOMOX SmartMesh IP kit (Figure below) comprises the following four componen
 
    ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_SMIP_Block%20Diagram.png)  
 
-## Board Layout  
-
-   ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX-SMIP_board_layout.PNG)
-
 ### Further Details
 See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of product features and benefits.
 
@@ -35,12 +31,8 @@ See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of 
 [Infineon IM69D130](https://www.arrow.com/en/products/search?cat=&q=IM69D130&r=true): High-performance MEMS microphone
 
 
-<br><br><br>
-ANION: Please fix board layout link below.
-<br><br><br>
-
-<p align="center"><b>Figure: iCOMOX Board Layout</b></p>
-![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Board_Layout.png)  
+![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX-SMIP_board_layout.PNG)  
+<p align="center"><b>Figure: iCOMOX Board Layout</b></p>  
 
 ## Reference documentation  
 * [BOM](../blob/master/BOM%20and%20Schematics/COMOX-BOM.xlsx)
