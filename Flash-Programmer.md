@@ -99,7 +99,7 @@ c.  Release the BOOT button.
  
     >**Note**: You can launch the Device Manager prior to performing this step, to verify which COM port to choose in later steps.  
  
-    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Done.png" width="500">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Done-iCOMOX_Monitor.png" width="500">                  
 
     **Figure: “Done"**  
   
