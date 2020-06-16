@@ -29,3 +29,18 @@ The iCOMOX always acknowledges any OUT messages from the iCOMOX Monitor GUI soft
 * SetConfiguration
 * Read/Write/VerifyEEPROM
 * Report (for reading sensor data)
+
+## Interfaces
+
+All the iCOMOX products have a USB interface which is implemented as UART over USB.
+
+The iCOMOX-SMIP has a wireless interface to mesh network created by Shiratech’s SMIP dongle. This dongle is connected to the host via a USB interface. The dongle implements HDLC packets over UART over USB. Each iCOMOX-SMIP wireless interface has a unique MAC address, which allows it to have a unique identity in the mesh network. It is used to allow the iCOMOX-SMIP to transfer packets to/from dongle and/or other iCOMOX-SMIP devices. The firmware supports communication only between an iCOMOX-SMIP to the host (via the dongle, and maybe also other iCOMOX-SMIP devices which serve as routing nodes in the mesh).
+
+
+
+The iCOMOX-NB-IoT and the iCOMOX-PoE supports a TCP/IP communication. The iCOMOX behave as the client – which means that they initiate the connection procedure to the remote server. If the link is disconnected then the iCOMOX will try to initiate the connection procedure again and again – until a link is reestablished.
+Since the TCP is a byte-oriented protocol which takes care on the frame boundaries, no special frames synchronization steps are done by iCOMOXs which use this interface, except of the following:
+Once either the host or the iCOMOX detects an illegal API-struct, it gracefully disconnects the link. Then both sides wait until the iCOMOX will reestablish the link, as mentioned before.
+Both sides apply TCP keepalive procedure in order to periodically checks connectivity.
+Note: The iCOMOX-NB-IoT has no TCP keepalive, so it sends sCOMOX_IN_MSG_Hello to the remote host every 10 seconds, during periods of inactivity.
+Note: The iCOMOX-NB-IoT puts its cellular IC into sleep mode, when it is configured to provide a schedule reporting. 60 seconds after the last message in the schedule completed, the IC is entered into sleep mode. Then the remote host lost its ability to control the iCOMOX-NB-IoT during the sleep time, until the next schedule arrives.
