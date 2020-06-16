@@ -22,4 +22,10 @@ The API communications protocol supports messages with the following communicati
 * “OUT” messages from the iCOMOX Monitor GUI software to the iCOMOX device
 * “IN” from the iCOMOX device to the iCOMOX Monitor GUI software.
 
-The iCOMOX always acknowledges any OUT messages from the iCOMOX Monitor GUI software with a respective IN message. Message types include Hello (to verify connectivity), Reset, GetConfiguration, SetConfiguration, Read/Write/VerifyEEPROM, and Report (for reading sensor data).
+The iCOMOX always acknowledges any OUT messages from the iCOMOX Monitor GUI software with a respective IN message. Message codes include:
+* Hello (to verify connectivity and basic information)
+* Reset
+* GetConfiguration
+* SetConfiguration
+* Read/Write/VerifyEEPROM
+* Report (for reading sensor data)
