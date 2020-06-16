@@ -84,7 +84,7 @@ To program the Flash, perform the following steps:
 
 7. Locate the BOOT and RESET buttons on the iCOMOX SMIP and perform the following sequence:  
 a.  Hold down both the BOOT and the RESET buttons.   
-b.  Release the RESET button.
+b.  Release the RESET button.  
 c.  Release the BOOT button. 
 
     <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/BOOT_and_RESET_Buttons.png" width="300">                  
@@ -108,6 +108,6 @@ c.  Release the BOOT button.
   
     >**Note**: [Page explains how to read the flash version. This method can be used to verify the flash has been successfully updated](Monitor#Information-view).  
 
-10. Restart the iCOMOX by clicking the RESET button (see image 34) on the iCOMOX, or by disconnecting the USB cable and switching the iCOMOX switch off and then back on.  
+10. Restart the iCOMOX by clicking the RESET button (see _Figure: The BOOT and the RESET Buttons_ in _Step 7_) on the iCOMOX, or by disconnecting the USB cable and switching the iCOMOX switch off and then back on.  
 
 11. Launch the iCOMOX Monitor, connect to the iCOMOX using the USB cable, then navigate to the Information tab. To verify that the flashing was successful, verify that the Information tab displays the correct firmware version.   
