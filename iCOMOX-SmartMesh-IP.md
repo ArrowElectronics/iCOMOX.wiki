@@ -14,6 +14,14 @@ The iCOMOX SmartMesh IP kit (Figure below) comprises the following four componen
 
     <p align="center"><b>Figure: The iCOMOX DA Kit</b></p>
 
+## Block Diagram  
+
+    ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_SMIP_Block Diagram.png)  
+
+## Board Layout  
+
+   ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX-SMIP_board_layout.PNG)
+
 ### Further Details
 See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of product features and benefits.
 
