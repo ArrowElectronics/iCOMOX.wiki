@@ -112,4 +112,53 @@ c.  Release the BOOT button.
 
 11. Launch the iCOMOX Monitor, connect to the iCOMOX using the USB cable, then navigate to the Information tab. To verify that the flashing was successful, verify that the Information tab displays the correct firmware version.  
 
-    > **Note:** In case that the Information tab does not display the iCOMOX firmware version, please first try reconnecting by using the Disconnect/Connect button.
+    > **Note:** In case that the Information tab does not display the iCOMOX firmware version, please first try reconnecting by using the Disconnect/Connect button.  
+
+## Flashing the iCOMOX NB-IoT/POE  
+
+To program the Flash, perform the following steps:  
+
+
+***
+
+**CAUTION:** While programming of the flash is in progress, do not stop the programming process or disconnect the USB cable, as it may result in permanent and irreversible damage to the flash.  
+
+***  
+
+1. Launch the iCOMOX Flash Programmer.  
+2. Click the Browse button to select the .hex file to be programmed.  
+
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Flash_Programmer.png" width="500">                  
+  
+    **Figure: iCOMOX Flash Programmer**  
+  
+    > **Note**: For the PC to correctly recognize the iCOMOX, the FTDI driver must be installed. For installation instructions, refer to [Appendix](Appendix-A).  
+    
+3. Perform the following sequence:  
+    A. Connect the iCOMOX to the PC using the USB-C cable.  
+    B. hold down the Bootloader button (the button next to the power switch).  
+    C. Turn the iCOMOX on by sliding the slide switch on the iCOMOX in the direction opposing the USB-C cable.  
+    D. Release the Bootloader button.  
+
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Flash_Programmer.png" width="500">                  
+  
+    **Figure: Switching the iCOMOX on**  
+
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Serial_Port_drop-down_menu.png" width="500">                  
+  
+    **Figure: The Serial Port drop-down menu**  
+
+    Select the suitable COM port (USB Serial Port) from the drop-down menu and click Start. Flashing should begin.  
+
+    > **Note:** You can launch the Device Manager prior to performing this step, to verify which COM port to choose in later steps.  
+
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Done.png" width="500">                  
+  
+    **Figure: "Done"**  
+
+4. Verify that “Done” appears at the end of the status report, indicating that flashing was successful.  
+5. Restart the iCOMOX by switching the iCOMOX switch off and then back on.  
+6. Launch the iCOMOX Monitor, connect to the iCOMOX using the USB cable, then navigate to the Information tab. To verify that the flashing was successful, verify that the Information tab displays the correct firmware version.  
+
+    > **Note:** In case that the Information tab does not display the iCOMOX firmware version, please first try reconnecting by using the Disconnect/Connect button.  
+
