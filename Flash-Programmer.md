@@ -110,4 +110,6 @@ c.  Release the BOOT button.
 
 10. Restart the iCOMOX by clicking the RESET button (see _Figure: The BOOT and the RESET Buttons_ in _Step 7_) on the iCOMOX, or by disconnecting the USB cable and switching the iCOMOX switch off and then back on.  
 
-11. Launch the iCOMOX Monitor, connect to the iCOMOX using the USB cable, then navigate to the Information tab. To verify that the flashing was successful, verify that the Information tab displays the correct firmware version.   
+11. Launch the iCOMOX Monitor, connect to the iCOMOX using the USB cable, then navigate to the Information tab. To verify that the flashing was successful, verify that the Information tab displays the correct firmware version.  
+
+    > **Note:** In case that the Information tab does not display the iCOMOX firmware version, please first try reconnecting by using the Disconnect/Connect button.
