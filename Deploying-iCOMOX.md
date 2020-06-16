@@ -1,5 +1,5 @@
 # Introduction
-iCOMOX is an open development platform which includes working iCOMOX device firmware and iCOMOX Monitor GUI software which communicate with each other by use of an Application Programming Interface (API) which is contained in an Software Development Kit (SDK). The SDK enables deployment of custom user applications.
+iCOMOX is an open development platform which includes working iCOMOX device firmware and iCOMOX Monitor GUI software which communicate with each other by use of an Application Programming Interface (API) which is contained in a Software Development Kit (SDK). The SDK enables deployment of custom user applications.
 
 The SDK can be downloaded [here](http://www.shiratech-solutions.com/products/icomox/) and contains:
 * iCOMOX firmware source code
