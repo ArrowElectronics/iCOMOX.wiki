@@ -34,7 +34,7 @@
 ## Main Window  
 
 <p align ="center">
-   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Main_Window.png">                  
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Main_Window.PNG">                  
    <br/>
    <b>Figure: Monitor Main Window</b>
 </P>
