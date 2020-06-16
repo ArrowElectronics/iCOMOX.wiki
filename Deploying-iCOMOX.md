@@ -18,7 +18,7 @@ The iCOMOX Monitor GUI Software is written in Python and can be targeted for Win
 # API
 The iCOMOX is controlled via an API with commands that are described as C structs. These commands are exchanged between the iCOMOX device and the iCOMOX Monitor GUI Software. Different interfaces can add more complexity to the layers below the API (frame sync header, fragmentation control, etc.), in order to support its transfer over the respective interface. 
 
-The API communications protocol supports messages with the following communication direction:
+The API communications protocol supports messages with the following communication directions:
 * “OUT” messages from the iCOMOX Monitor GUI software to the iCOMOX device
 * “IN” from the iCOMOX device to the iCOMOX Monitor GUI software.
 
