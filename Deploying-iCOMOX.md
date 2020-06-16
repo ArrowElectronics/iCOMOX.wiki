@@ -6,7 +6,7 @@ The SDK can be downloaded [here](http://www.shiratech-solutions.com/products/ico
 * iCOMOX Monitor GUI software source code and project
 * iCOMOX SDK Manual
 
-This wiki page covers the basic concepts of the SDK and the iCOMOX SDK Manual should be referenced for further detail.
+This wiki page covers only the basic concepts of the SDK. The iCOMOX SDK Manual should be referenced for further detail.
 
 # iCOMOX Firmware
 
