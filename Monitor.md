@@ -163,7 +163,7 @@ The Information View displays the following data:
 ### EEPROM View  
 
 <p align="center">
-   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_EEPROM_View.PNG" width="550">                  
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_EEPROM_View.PNG" width="600">                  
    <br/>
    <b>Figure: Monitor EEPROM View</b>
 </p>
@@ -189,7 +189,7 @@ The Configuration View displays the following functionalities:
 <p align="center">
    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_Clients_View.PNG" width="550">                  
    <br/>
-   <b>Figure: Monitor EEPROM View</b>
+   <b>Figure: Monitor Clients View</b>
 </p>
 
 * Client table – Displays the list of iCOMOX clients currently connected to the TCP/IP server.
