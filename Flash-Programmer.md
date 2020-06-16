@@ -140,7 +140,7 @@ To program the Flash, perform the following steps:
     C. Turn the iCOMOX on by sliding the slide switch on the iCOMOX in the direction opposing the USB-C cable.  
     D. Release the Bootloader button.  
 
-    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Flash_Programmer.png" width="500">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Switching_iCOMOX_ON-NB-IoT_PoE.png" width="500">                  
   
     **Figure: Switching the iCOMOX on**  
 
@@ -152,7 +152,7 @@ To program the Flash, perform the following steps:
 
     > **Note:** You can launch the Device Manager prior to performing this step, to verify which COM port to choose in later steps.  
 
-    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Done.png" width="500">                  
+    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Done-iCOMOX_Monitor.png" width="500">                  
   
     **Figure: "Done"**  
 
