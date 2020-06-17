@@ -2,6 +2,6 @@ The iCOMOX SmartMesh IP product can also connect with the iCOMOX Monitor GUI sof
  
 
 ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX%20SMIP-dataflow.png)  
-<p align="center">iCOMOX-SMIP Dataflow </p>
+<p align="center"><b>Figure: iCOMOX-SMIP Dataflow</b></p>
 
 See the [User Manual](../blob/master/iCOMOX%20User%20Manual%20release%202.7.pdf) for instructions for configuring the connection and further details.
