@@ -23,8 +23,7 @@ See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of 
 [Infineon IM69D130](https://www.arrow.com/en/products/search?cat=&q=IM69D130&r=true): High-performance MEMS microphone  
 [Microchip Technology KSZ8851SNLI](https://www.arrow.com/en/products/search?cat=&q=KSZ8851SNLI&r=true): Single-chip Fast Ethernet controller  
 
-
-<br><br><br>
+<br>
 
 ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX-PoE_board_layout.PNG)  
 <p align="center"><b>Figure: iCOMOX-PoE Board Layout</b></p>  
