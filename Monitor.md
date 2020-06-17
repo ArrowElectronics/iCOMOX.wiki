@@ -119,7 +119,7 @@ The Configuration View displays the following three main functional areas:
     * Raw data mode sensor selection for data acquisition and display in the Main Window.  
     * Save data to SD card – `Refer to the SD Card chapter`.  
     * Anomaly detection – enables the use of anomaly detection algorithm (configured and displayed in the Live Data tab) – `Refer to the Anomaly Detection chapter`.  
-    * Configure periodic scheduled reporting – Set the iCOMOX POE to transmit a fixed amount (repetitions) of selected sensors samples, every certain amount of minutes (activation period).  
+    * Configure periodic scheduled reporting – Set the iCOMOX PoE to transmit a fixed amount (repetitions) of selected sensors samples, every certain amount of minutes (activation period).  
     * Set – Send a set configuration command to the iCOMOX, to have it configured in accordance with the selected checkboxes.  
     * Get – Read and display the iCOMOX current configuration.   
 * Save to File - Enables saving currently acquired live sensor data into a log “xlsx” file.  
@@ -136,7 +136,7 @@ The Configuration View displays the following three main functional areas:
 
     >**Note**: After resetting the iCOMOX using the Monitor Reset button, to complete the reset action it is necessary to:  
             * In USB mode - click ‘Disconnect’ and then ‘Connect’.  
-            * In TCP/IP mode – re-select the iCOMOX POE client from the client table.  
+            * In TCP/IP mode – re-select the iCOMOX PoE client from the client table.  
     * Binary file to text file conversion – `Converts the binary data file to readable text format`.   
  
 ### Information View  
@@ -172,9 +172,9 @@ The Information View displays the following data:
 
 The Configuration View displays the following functionalities:  
 * Part number text field (read only) – displays the part number.  
-* Serial number (read only) – displays the connected iCOMOX POE unique serial number.  
+* Serial number (read only) – displays the connected iCOMOX PoE unique serial number.  
 * Name (r/w) – Allows the user to set the iCOMOX with a custom identification string (for example, “Water pump A floor 2”).  
-* Board type (read only) – displays the iCOMOX board type: NBIOT/SMIP/POE.  
+* Board type (read only) – displays the iCOMOX board type: NBIoT/SMIP/PoE.  
 * Board revision (read only) – displays the board revision.  
 * Client static IP address – Configures a static IP for the iCOMOX client within the LAN.  
 * Mask address – The mask address of the LAN in which the iCOMOX and the PC running the iCOMOX Monitor resides.  
@@ -196,7 +196,7 @@ The Configuration View displays the following functionalities:
 
 * Client table – Displays the list of iCOMOX clients currently connected to the TCP/IP server.
      * Type – SMIP/NB-IoT/PoE 
-     * iCOMOX Name – User configurable string, for example: “POE Roof, Antenna motor”  
+     * iCOMOX Name – User configurable string, for example: “PoE Roof, Antenna motor”  
      * Unique ID – A factory programmed ID, unique to each individual iCOMOX board.  
      * IP address + Port – Shows the remote IP address and port of an iCOMOX client.  
 * Deselect client button – Stops the selected iCOMOX live data from being displayed in the Live Data view. Once clicked, get/set commands from the configuration tab will no longer apply.  
