@@ -7,7 +7,7 @@
 * Sealing (6)  
    
 
-![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_PoE_mechanical_structure.JPG)  
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_PoE_mechanical_structure.JPG" width="200">   
 **Figure: iCOMOX PoE Mechanical Structure**  
    
 ## The iCOMOX PoE/NB-IoT Mounting Kit   
