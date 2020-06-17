@@ -10,6 +10,9 @@ In the Statistics view, the moving average of each sensor is computed together w
   
 In the Configuration view, you can select the sensors whose data require being displayed. In addition, you can schedule the acquisition as either continuous, or at a specified frequency.
 
+## Block Diagram  
+
+![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Siratech_ICOMOX_Block%20Diagram_June16.png)
 ## Next Steps
 Click on the link the corresponds to your product.
 * [iCOMOX SmartMesh IP](iCOMOX-SmartMesh-IP)
