@@ -1,6 +1,6 @@
-The iCOMOX NB IOT can send sensor data to the iCOMOX Monitor GUI Software in two ways:
+The iCOMOX NB IoT can send sensor data to the iCOMOX Monitor GUI Software in two ways:
 * via USB
-* via an NB IOT connection
+* via an NB IoT connection
 
 Details of the product are below.
 
