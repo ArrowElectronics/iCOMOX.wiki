@@ -22,12 +22,9 @@ See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of 
 [Infineon IM69D130](https://www.arrow.com/en/products/search?cat=&q=IM69D130&r=true): High-performance MEMS microphone  
 
 <br><br><br>
-ANION: Please update featured products. Please fix board layout link below. Find correct one for NB IOT product.
-<br><br><br>
 
-
+![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX-NB-IoT_board_layout.PNG)  
 <p align="center"><b>Figure: iCOMOX Board Layout</b></p>
-![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX-NB-IoT_Board_Layout.PNG)  
 
 ## Reference documentation  
 * [BOM](../blob/master/BOM%20and%20Schematics/COMOX-BOM.xlsx)
