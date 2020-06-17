@@ -7,7 +7,7 @@
 * Sealing (6)  
    
 
-<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_PoE_mechanical_structure.JPG" width="300">
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_PoE_mechanical_structure.JPG" width="400">
 <br/>   
 **Figure: iCOMOX PoE Mechanical Structure**  
    
