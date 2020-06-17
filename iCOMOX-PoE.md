@@ -21,7 +21,7 @@ See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of 
 [Analog Devices ADXL1002](https://www.arrow.com/en/products/search?cat=&q=ADXL1002&r=true): Low Noise, High-Frequency +/-50g MEMS Accelerometer   
 [Bosch BMM150](https://www.arrow.com/en/products/search?q=BMM150&cat=&r=true&promoGroupLevel=man&filters=Manufacturer_name:Bosch;): 3-axis magnetic field sensor  
 [Infineon IM69D130](https://www.arrow.com/en/products/search?cat=&q=IM69D130&r=true): High-performance MEMS microphone  
-[Microchip Technology KSZ8851SNLI](https://www.arrow.com/en/products/search?cat=&q=KSZ8851SNLI&r=true): Single-chip Fast Ethernet controller consisting of a 10/100 physical layer transceiver (PHY), a MAC, and a Serial Peripheral Interface (SPI)  
+[Microchip Technology KSZ8851SNLI](https://www.arrow.com/en/products/search?cat=&q=KSZ8851SNLI&r=true): Single-chip Fast Ethernet controller  
 
 
 <br><br><br>
