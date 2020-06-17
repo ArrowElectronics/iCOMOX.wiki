@@ -4,6 +4,12 @@ The iCOMOX NB IOT can send sensor data to the iCOMOX Monitor GUI Software in two
 
 Details of the product are below.
 
+## Block Diagram   
+
+   ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_PoE_Block%20Diagram.PNG)  
+
+
+
 ### Further Details
 See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of product features and benefits.
 
@@ -16,8 +22,9 @@ ANION: Please update featured products. Please fix board layout link below. Find
 <br><br><br>
 
 
-<p align="center"><b>Figure: iCOMOX Board Layout</b></p>
-![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_Board_Layout.png)  
+![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX-PoE_board_layout.PNG)  
+<p align="center"><b>Figure: iCOMOX-PoE Board Layout</b></p>  
+
 
 ## Reference documentation  
 * [BOM](../blob/master/BOM%20and%20Schematics/COMOX-BOM.xlsx)
