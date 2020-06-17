@@ -9,7 +9,8 @@
 
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_PoE_mechanical_structure.JPG" width="400">
 <br/>   
-**Figure: iCOMOX PoE Mechanical Structure**  
+<b>Figure: iCOMOX PoE Mechanical Structure</b>
+  
    
 ## The iCOMOX PoE/NB-IoT Mounting Kit   
 The Mounting Kit (Figure below) provides a versatile solution for mounting the iCOMOX sensor pack onto the monitored equipment.   
