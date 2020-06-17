@@ -1,4 +1,6 @@
-# Overview   
+# Overview 
+
+The iCOMOX Monitor is a Windows GUI software application written in Python. It communicates with the iCOMOX device for the purposes of configuring the device, controlling it, and receiving sensor data from it. In the iCOMOX Monitor the communication interface is selected, desired sensor data is selected, and the sensor samples are displayed graphically.
 
 <br/>
 <p align ="center">
