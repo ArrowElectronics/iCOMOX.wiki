@@ -40,5 +40,5 @@ For more information/support, contact support@shiratech-solutions.com.
 
 >**Note**: Only the 61.25mm distance holes are to be considered during the design. These holes are made to accommodate m4 screws.  
 
-![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_PoE_NB-IoT_mounting_adaptor.JPG)  
+![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_PoE_NB-IoT_mounting_adaptor.jpg)  
 **Figure: The Mounting Adaptor - iCOMOX PoE/NB-IoT**  
