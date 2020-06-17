@@ -174,7 +174,7 @@ The Configuration View displays the following functionalities:
 * Part number text field (read only) – displays the part number.  
 * Serial number (read only) – displays the connected iCOMOX PoE unique serial number.  
 * Name (r/w) – Allows the user to set the iCOMOX with a custom identification string (for example, “Water pump A floor 2”).  
-* Board type (read only) – displays the iCOMOX board type: NBIoT/SMIP/PoE.  
+* Board type (read only) – displays the iCOMOX board type: NB-IoT/SMIP/PoE.  
 * Board revision (read only) – displays the board revision.  
 * Client static IP address – Configures a static IP for the iCOMOX client within the LAN.  
 * Mask address – The mask address of the LAN in which the iCOMOX and the PC running the iCOMOX Monitor resides.  
