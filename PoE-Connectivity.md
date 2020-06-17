@@ -5,4 +5,4 @@ The iCOMOX PoE product can also connect with the iCOMOX Monitor GUI software run
 <p align="center"><b>Figure: iCOMOX PoE Dataflow</b></p>
 
 
-See the [User Manual](../blob/master/iCOMOX%20User%20Manual%20release%202.7.pdf) for instructions for configuring the connection and further details. Refer to the section "Connecting the iCOMOX POE to a TCP Server Using TCP Over Ethernet."
+See the [User Manual](../blob/master/iCOMOX%20User%20Manual%20release%202.7.pdf) for instructions for configuring the connection and further details. Refer to the section "Connecting the iCOMOX PoE to a TCP Server Using TCP Over Ethernet."
