@@ -7,7 +7,7 @@
 * Sealing (6)  
    
 
-![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_mechanical_structure.jpg)  
+![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_PoE_mechanical_structure.JPG)  
 **Figure: iCOMOX PoE Mechanical Structure**  
    
 ## The iCOMOX PoE/NB-IoT Mounting Kit   
@@ -17,7 +17,7 @@ The Mounting Kit (Figure below) provides a versatile solution for mounting the i
 1. Two-screw Adaptor (3) – secures to the iCOMOX sensor pack with two screws (4). This adaptor has a hole at each end, which can enable fitting to such motors as the three-phase, Size 63 Induction Motor.  
 2. Slot Adaptor (3) – designed with slots instead of holes, providing additional versatility. If the Two-screw Adaptor (3) fits your equipment, you do not require the Slot Adaptor (3).   
 
-![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_mounting_kit.jpg)  
+![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_PoE_NB-IoT_mounting_kit.JPG)  
 **Figure: iCOMOX PoE/NB-IoT Mounting Kit Adaptors**    
 
 **Table: iCOMOX PoE/NB-IoT Mounting Kit Components**
@@ -39,5 +39,5 @@ For more information/support, contact support@shiratech-solutions.com.
 
 >**Note**: Only the 61.25mm distance holes are to be considered during the design. These holes are made to accommodate m4 screws.  
 
-![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_mounting_adaptor.jpg)  
+![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_PoE_NB-IoT_mounting_adaptor.JPG)  
 **Figure: The Mounting Adaptor - iCOMOX PoE/NB-IoT**  
