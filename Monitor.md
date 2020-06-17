@@ -8,7 +8,7 @@
 <br/><br/>
 
 <p align ="center">
-   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_overview2.PNG">                  
+   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Monitor_overview2.jpg">                  
 </p>    
 
 <br/><br/>
