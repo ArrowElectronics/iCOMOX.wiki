@@ -28,7 +28,7 @@ The Mounting Kit (Figure below) provides a versatile solution for mounting the i
 | :--- | :--- | :--- | :--- |  
 | 1  |  MK-03-R02 | SPACER | 2 |   
 | 2  |  MK-02-R02 | MOTOR PLATE | 1 |  
-| 3  |  MK-01-R02 | NBIOT/POE PLATE | 1 |   
+| 3  |  MK-01-R02 | NB-IoT/PoE PLATE | 1 |   
 | 4  |  DIN 965 – M4 x 6  | FH SCREW PH M4X6, BLACK OXIDE | 4 |   
 | 5  |  DIN 965 – M5 x 25  | FH SCREW PH M5X25, BLACK OXIDE | 2 |   
 | 5  |  Hexagon Nut ISO 4032 – M5  | HEX NUT M5, BLACK OXIDE | 2 |  
