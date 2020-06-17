@@ -21,7 +21,7 @@ See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of 
 [Bosch BMM150](https://www.arrow.com/en/products/search?q=BMM150&cat=&r=true&promoGroupLevel=man&filters=Manufacturer_name:Bosch;): 3-axis magnetic field sensor  
 [Infineon IM69D130](https://www.arrow.com/en/products/search?cat=&q=IM69D130&r=true): High-performance MEMS microphone  
 
-<br><br><br>
+<br>
 
 ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX-NB-IoT_board_layout.PNG)  
 <p align="center"><b>Figure: iCOMOX Board Layout</b></p>
