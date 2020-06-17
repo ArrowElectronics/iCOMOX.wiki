@@ -1,4 +1,4 @@
-# The iCOMOX SMIP Sensor Pack  
+## The iCOMOX SMIP Sensor Pack  
  The iCOMOX SMIP Sensor Pack comprises the following equipment:  
 • LED indicators (1)  
 • Case (2)       
@@ -12,7 +12,7 @@
 ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_mechanical_structure.jpg)  
 **Figure: iCOMOX SMIP Mechanical Structure**  
    
-# The iCOMOX SMIP Mounting Kit   
+## The iCOMOX SMIP Mounting Kit   
 The Mounting Kit (Figure below) provides a versatile solution for mounting the iCOMOX SMIP sensor pack onto the monitored equipment.   
 
  The Mounting Kit includes the following two adaptors:   
@@ -32,7 +32,7 @@ The Mounting Kit (Figure below) provides a versatile solution for mounting the i
 | 4  |  DIN EN ISO 7046-1-M4 x 10 - Z – 10N  | &nbsp; | 4 |   
 | 5  | DIN EN ISO 7046-1-M4 x 20 - Z – 20N  | &nbsp; | 2 |   
 
-# Creating an Adaptor for iCOMOX SMIP  
+## Creating an Adaptor for iCOMOX SMIP  
   
 When the supplied adaptors do not fit your equipment, you can produce an adaptor according to the dimensions of the supplied adaptor in Figure.  
 
