@@ -24,7 +24,7 @@ See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of 
 <br>
 
 ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX-NB-IoT_board_layout.PNG)  
-<p align="center"><b>Figure: iCOMOX Board Layout</b></p>
+<p align="center"><b>Figure: iCOMOX NB-IoT Board Layout</b></p>
 
 ## Reference documentation  
 * [BOM](../blob/master/BOM%20and%20Schematics/COMOX-BOM.xlsx)
