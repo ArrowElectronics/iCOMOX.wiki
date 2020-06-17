@@ -1,4 +1,4 @@
-# The iCOMOX NB-IoT Sensor Pack  
+## The iCOMOX NB-IoT Sensor Pack  
  The iCOMOX NB-IoT Sensor Pack comprises the following equipment:  
 • Case (1)  
 • Cover (2)       
@@ -9,7 +9,7 @@
 ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_mechanical_structure.jpg)  
 **Figure: iCOMOX NB-IoT Mechanical Structure**  
    
-# The iCOMOX PoE/NB-IoT Mounting Kit   
+## The iCOMOX PoE/NB-IoT Mounting Kit   
 The Mounting Kit (Figure below) provides a versatile solution for mounting the iCOMOX sensor pack onto the monitored equipment.   
 
  The Mounting Kit includes the following two adaptors:   
@@ -30,7 +30,7 @@ The Mounting Kit (Figure below) provides a versatile solution for mounting the i
 | 5  |  DIN 965 – M5 x 25  | FH SCREW PH M5X25, BLACK OXIDE | 2 |   
 | 5  |  Hexagon Nut ISO 4032 – M5  | HEX NUT M5, BLACK OXIDE | 2 |  
 
-# Creating an Adaptor for iCOMOX PoE/NB-IoT  
+## Creating an Adaptor for iCOMOX PoE/NB-IoT  
   
 When the supplied adaptors do not fit your equipment, you can produce an adaptor according to the dimensions of the supplied adaptor in Figure.  
 
