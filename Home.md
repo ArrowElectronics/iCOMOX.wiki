@@ -16,8 +16,8 @@ In the Configuration view, you can select the sensors whose data require being d
 ## Next Steps
 Click on the link the corresponds to your product.
 * [iCOMOX SmartMesh IP](iCOMOX-SmartMesh-IP)
-* [iCOMOX NB-IOT](iCOMOX-NB-IOT)
-* [iCOMOX POE](iCOMOX-POE)
+* [iCOMOX NB-IoT](iCOMOX-NB-IoT)
+* [iCOMOX PoE](iCOMOX-PoE)
 
 
 ## Reference documentation  
