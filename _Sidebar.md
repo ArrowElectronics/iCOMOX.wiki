@@ -10,6 +10,9 @@
 * [Flash Programmer](Flash-Programmer)
 * [iCOMOX Monitor GUI Software](Monitor)
 * [Mechanical Structure and Mounting](Mechanical-Structure-and-Mounting)
+  * [iCOMOX SmartMesh IP](Structure-and-Mounting(iCOMOX-SmartMesh-IP))
+  * [iCOMOX NB-IoT](Structure-and-Mounting(iCOMOX-NB-IoT))
+  * [iCOMOX PoE](Structure-and-Mounting(iCOMOX-PoE))
 * [Deploying iCOMOX](Deploying-iCOMOX)
 
 [iCOMOX]: https://github.com/ArrowElectronics/iCOMOX/wiki
