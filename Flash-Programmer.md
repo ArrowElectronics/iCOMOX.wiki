@@ -114,7 +114,7 @@ c.  Release the BOOT button.
 
     > **Note:** In case that the Information tab does not display the iCOMOX firmware version, please first try reconnecting by using the Disconnect/Connect button.  
 
-## Flashing the iCOMOX NB-IoT/POE  
+## Flashing the iCOMOX NB-IoT/PoE  
 
 To program the Flash, perform the following steps:  
 
