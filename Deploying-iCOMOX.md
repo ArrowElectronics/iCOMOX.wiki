@@ -38,8 +38,8 @@ The following files include functions for sending and receiving the above messag
 * iCOMOX_messages.py: contains wrappers around struct.pack() & struct.unpack()
   * See functions OUT_MSG_xxx() (e.g. OUT_MSG_Hello()). These convert parameters for the OUT messages into a bytearray type.
   * See functions IN_MSG_xxx() (e.g. IN_MSG_GetConfiguration()). These take the bytearray of the incoming message and splits it into the fields it is made of.
-messages_utils.py:
-Contains the on_get_in_message_size() that takes the bytearray that were accumulated (in the GUI side) so far and returns how many bytes are needed to be read in order to complete the message (it returns -1 if it detects invalid message, and 0 if it detects a complete message that can processed now).
+* messages_utils.py:
+  * on_get_in_message_size(). Reads the bytearray accumulated thus far by the GUI and returns how many bytes are needed to be read in order to complete the message (it returns -1 if it detects invalid message, and 0 if it detects a complete message that can processed now).
 
 
 # Communication Interfaces
