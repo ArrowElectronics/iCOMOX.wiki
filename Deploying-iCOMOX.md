@@ -22,6 +22,7 @@ The API communications protocol supports messages with the following communicati
 * “OUT” messages from the iCOMOX Monitor GUI software to the iCOMOX device
 * “IN” from the iCOMOX device to the iCOMOX Monitor GUI software.
 
+## API Message Codes
 The iCOMOX always acknowledges any OUT messages from the iCOMOX Monitor GUI software with a respective IN message. Message codes include:
 * Hello (to verify connectivity and basic information)
 * Reset
@@ -30,13 +31,24 @@ The iCOMOX always acknowledges any OUT messages from the iCOMOX Monitor GUI soft
 * Read/Write/VerifyEEPROM
 * Report (for reading sensor data)
 
-## Communication Interfaces
+## API Functions
 
-### USB Interface
+The following files include functions for sending and receiving the above message codes.
+
+* iCOMOX_messages.py: contains wrappers around struct.pack() & struct.unpack()
+  * See functions OUT_MSG_xxx() (e.g. OUT_MSG_Hello()). These convert parameters for the OUT messages into a bytearray type.
+  * See functions IN_MSG_xxx() (e.g. IN_MSG_GetConfiguration()). These take the bytearray of the incoming message and splits it into the fields it is made of.
+messages_utils.py:
+Contains the on_get_in_message_size() that takes the bytearray that were accumulated (in the GUI side) so far and returns how many bytes are needed to be read in order to complete the message (it returns -1 if it detects invalid message, and 0 if it detects a complete message that can processed now).
+
+
+# Communication Interfaces
+
+## USB Interface
 All the iCOMOX products have a USB interface which is implemented as UART over USB.
 
-### SMIP Interface
+## SMIP Interface
 The iCOMOX-SMIP has a wireless interface to mesh network created by Shiratech’s SMIP dongle. This dongle is connected to the host via a USB interface. The dongle implements HDLC packets over UART over USB. Each iCOMOX-SMIP wireless interface has a unique MAC address, which allows it to have a unique identity in the mesh network. It is used to allow the iCOMOX-SMIP to transfer packets to/from dongle and/or other iCOMOX-SMIP devices. The firmware supports communication only between an iCOMOX-SMIP to the host (via the dongle, and maybe also other iCOMOX-SMIP devices which serve as routing nodes in the mesh).
 
-### TCP/IP Interface
+## TCP/IP Interface
 The iCOMOX-NB-IoT and the iCOMOX-PoE support TCP/IP communications. The iCOMOX device behaves as the client and the iCOMOX Monitor GUI software behaves as the server. This means that the iCOMOX device initiates the connection procedure to the iCOMOX Monitor GUI software. If the link is disconnected, the iCOMOX will try to initiate the connection procedure again and again – until a link is reestablished.
