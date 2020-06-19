@@ -23,3 +23,14 @@ Sometimes it is necessary to make adjustments to settings of any firewalls you h
 
 ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/firewall.jpg)  
 <p align="center"><b>Figure: Windows Defender Firewall allowed apps</b></p>
+
+### Additional Troubleshooting
+
+
+* Turn off the iCOMOX-PoE
+* Check if you can reach with ping from your computer to the IP address set in EEPROM for the iCOMOX device. If so there may be another device with the same IP address.
+* Turn iCOMOX-PoE back on
+* Reread the EEPROM parameters and check if the parameters match what you expect.
+* Check in your router that the static IP address you provided to the iCOMOX is not within the router’s DHCP pool. If it is the case, then configure the iCOMOX with a static IP address that is outside of this pool, or enable the DHCP option. Rewrite the EEPROM.
+* Check the firewall of your PC and of your router, and ensure that it does not block incoming TCP connections on port 1210. You can verify that TCP packets do not arrive with wireshark. In the capture filter please enter “TCP AND PORT 1210”, to filter out all the non relevant packets of the selected interface.
+* If the connection succeeds, the indicator int the GUI turns green. But if it turns yellow, then this at least confirms that the selected port is available. If it does not turn yellow, then try a different port.
