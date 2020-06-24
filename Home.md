@@ -12,7 +12,12 @@ In the Configuration view, you can select the sensors whose data require being d
 
 ## Block Diagram  
 
-![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Siratech_ICOMOX_Block%20Diagram_June16.png)
+![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Siratech_ICOMOX_Block%20Diagram_June16.png)  
+
+### Further Details
+See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of product features and benefits.  
+
+
 ## Next Steps
 Click on the link the corresponds to your product.
 * [iCOMOX SmartMesh IP](iCOMOX-SmartMesh-IP)
