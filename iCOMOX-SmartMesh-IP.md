@@ -38,7 +38,6 @@ See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of 
 ## Reference documentation  
 * [BOM](../blob/master/BOM%20and%20Schematics/COMOX-BOM.xlsx)
 * [Schematics](../blob/master/BOM%20and%20Schematics/Schematics-iCOMOX-Smart-Mesh.pdf)
-* [iCOMOX Product Brochure](../blob/master/iCOMOX_Product_Brochure.pdf)
 * [User Manual](../blob/master/iCOMOX%20User%20Manual%20release%202.7.pdf)
 * [Datasheet](../blob/master/iCOMOX_DataSheet.pdf)
    
