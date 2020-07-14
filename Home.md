@@ -8,11 +8,11 @@ After installing the iCOMOX DA Monitor and connecting the iCOMOX to the PC using
  
 In the Statistics view, the moving average of each sensor is computed together with its standard deviation and its maximal and minimal value. 
   
-In the Configuration view, you can select the sensors whose data require being displayed. In addition, you can schedule the acquisition as either continuous, or at a specified frequency.
+In the Configuration view, you can select the sensors whose data require being displayed. In addition, you can schedule the acquisition as either continuous or at a specified frequency.
 
 ## Block Diagram  
 
-![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Siratech_ICOMOX_Block%20Diagram_June16.png)  
+![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Siratech_ICOMOX_Block%20Diagram_July13N.png)
 
 ### Further Details
 See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of product features and benefits.  
