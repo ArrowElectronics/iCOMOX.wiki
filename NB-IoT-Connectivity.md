@@ -1,4 +1,4 @@
-The iCOMOX NB IoT product can also connect with the iCOMOX Monitor GUI software running on a PC via an NB IoT connection. This is achieved by installing a SIM card in the iCOMOX device. Then the APN settings, and TCP server IP address and port are programmed into the EEPROM of the iCOMOX via the USB connection.
+The iCOMOX NB IoT product can also connect with the iCOMOX Monitor GUI software running on a PC (or any cloub based application) via an NB IoT connection. This is achieved by installing a SIM card in the iCOMOX device. Then the APN settings, and TCP server IP address and port are programmed into the EEPROM of the iCOMOX via the USB connection.
 
 
 ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX%20NB-IoT-dataflow.png)  
@@ -11,6 +11,7 @@ See the [User Manual](../blob/master/iCOMOX%20User%20Manual%20release%202.7.pdf)
 
 A thorough explanation for NB-IoT is outside the scope of this documentation because it depends on many factors such as wireless provider, firewall settings, and so on. An example is nevertheless provided below using a SIM card provided by 1NCE.
 
+* If the iCOMOX is not already connected to your computer with a USB cable from a previous step, connect it now.
 * Start the iCOMOX Monitor software.
 * Select the appropriate COM port.
 * Click on the radio button for USB
