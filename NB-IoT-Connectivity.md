@@ -1,4 +1,4 @@
-The iCOMOX NB IoT product can also connect with the iCOMOX Monitor GUI software running on a PC (or any cloub based application) via an NB IoT connection. This is achieved by installing a SIM card in the iCOMOX device. Then the APN settings, and TCP server IP address and port are programmed into the EEPROM of the iCOMOX via the USB connection.
+The iCOMOX NB IoT product can also connect with the iCOMOX Monitor GUI software running on a PC (or any cloud based application) via an NB IoT connection. This is achieved by installing a SIM card in the iCOMOX device. Then the APN settings, and TCP server IP address and port are programmed into the EEPROM of the iCOMOX via the USB connection.
 
 
 ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX%20NB-IoT-dataflow.png)  
@@ -17,12 +17,14 @@ A thorough explanation for NB-IoT is outside the scope of this documentation bec
 * Click on the radio button for USB
 * Click the Connect button. The button turns green to indicate connection.
 * Select the Configuration tab and deselect the checkbox "Raw sensors data to acquire"
+* Click the Set button.
 
 ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_config_settings.png)
 
 
-* Select the E2PROM tab and enter the Context type, authentication, and APN settings for your wireless provider.
+* Select the E2PROM tab and enter the Context type, authentication, and APN settings for your wireless provider. (Or enter MQTT parameters if using MQTT).
 * Enter the IP address and port for the server you plan to connect your iCOMOX device to.
+* Insure that "Manual operator selection" and "Use SSL" checkboxes are both deselected.
 
 ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_eeprom_settings_for_1nce.png)
 
