@@ -21,5 +21,6 @@ A thorough explanation for NB-IoT is outside the scope of this documentation bec
 
 
 * Select the E2PROM tab and enter the Context type, authentication, and APN settings for your wireless provider.
+* Enter the IP address and port for the server you plan to connect your iCOMOX device to.
 
 ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_eeprom_settings_for_1nce.png)
