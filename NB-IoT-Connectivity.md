@@ -28,3 +28,4 @@ A thorough explanation for NB-IoT is outside the scope of this documentation bec
 * Click Program EEPROM then Verify EEPROM
 * Open iCOMOX Software on the server located at the remote address specified in E2PROM tab.
 * Click on Live Data tab and watch for data collection.
+* See [https://www.mcc-mnc.com/](https://www.mcc-mnc.com/) for more information about mobile data networks by country.
