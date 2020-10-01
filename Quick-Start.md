@@ -14,13 +14,14 @@ Before running the iCOMOX Data Acquisition Kit for the first time, perform the f
 # Connecting with the USB Cable  
 To connect with the USB cable, perform the following steps:  
 1. Note that due to the functionality of the USB chip on the iCOMOX device it may be necessary to disconnect USB hubs from the computer even if hubs are being used to supply other unrelated USB devices. USB hubs can introduce connectivity problems with the iCOMOX device.
-2. Turn on the iCOMOX by sliding the slide switch on the iCOMOX (see page - [Connecting iCOMOX](Connecting-iCOMOX)).  
-3. Connect the iCOMOX to the Windows PC using the USB-C cable.  
-4. The iCOMOX LED will illuminate in orange and the board will vibrate for 2 seconds, indicating that the built-in test is in progress. Once completed, the iCOMOX LED will be illuminated in green, signaling that the iCOMOX has loaded successfully. If a hardware malfunction has been detected, the LED will illuminate in red (refer to the [Troubleshooting](Troubleshooting) page).  
-5. Launch the Device Manager and note which COM port represents the iCOMOX.  
-6. Launch the iCOMOX Monitor (when installation is required, refer to page -[Monitor Installation Instructions](Monitor#Installing-the-iCOMOX-Monitor)). Monitor Launch can take up to 40 seconds.  
-7. In the Communication panel, select the USB communication mode.  
-8. From the COM port drop-down menu, select the suitable COM port (refer to step 4).  
+2. Insure that the USB connection is very tightly coupled to the iCOMOX device. Connections that are inadequately tight can deliver power to the device but result in intermittent or bad data connections. Once tightly coupled, tighted the screws to insure a continuously suitable connection.
+3. Turn on the iCOMOX by sliding the slide switch on the iCOMOX (see page - [Connecting iCOMOX](Connecting-iCOMOX)).  
+4. Connect the iCOMOX to the Windows PC using the USB-C cable.  
+5. The iCOMOX LED will illuminate in orange and the board will vibrate for 2 seconds, indicating that the built-in test is in progress. Once completed, the iCOMOX LED will be illuminated in green, signaling that the iCOMOX has loaded successfully. If a hardware malfunction has been detected, the LED will illuminate in red (refer to the [Troubleshooting](Troubleshooting) page).  
+6. Launch the Device Manager and note which COM port represents the iCOMOX.  
+7. Launch the iCOMOX Monitor (when installation is required, refer to page -[Monitor Installation Instructions](Monitor#Installing-the-iCOMOX-Monitor)). Monitor Launch can take up to 40 seconds.  
+8. In the Communication panel, select the USB communication mode.  
+9. From the COM port drop-down menu, select the suitable COM port (refer to step 4).  
       
     >**Note**: If the COM port drop-down menu is empty, close the iCOMOX Monitor window, turn the iCOMOX off and then on again, and repeat from Step 2.  
 
@@ -28,8 +29,8 @@ To connect with the USB cable, perform the following steps:
     
 <p align="center"><b>Figure: The Monitor Configuration Tab</b></p>
 
-9. Click the Configuration tab and from the Configuration view, select the sensor data to be acquired.  
-10. Click Connect.  
+10. Click the Configuration tab and from the Configuration view, select the sensor data to be acquired.  
+11. Click Connect.  
  
     >**Note**: After clicking the blue Connect button, the Monitor establishes communication with the iCOMOX. The Colored Status Indicator color changes, as described in the following table.  
 
@@ -57,7 +58,7 @@ To connect with the USB cable, perform the following steps:
    
     >**Note**: 5-10 seconds after the Colored Status Indicator in the iCOMOX Monitor Software turns green, the signals from the sensors appear on the plots. The green LED on the iCOMOX device blinks repeatedly when data is being transferred from the iCOMOX to the PC. When data is not being transferred, the green iCOMOX LED remains green during normal operation or red if the built-in self-test has failed indicating possible hardware malfunction.   
   
-10. Verify the following, which signifies that the connection has been established successfully:  
+12. Verify the following, which signifies that the connection has been established successfully:  
       - The Colored Status Indicator is green.   
       - The Status Bar displays the Connected to iCOMOX message.  
       - The iCOMOX green LED should repeatedly toggle on and off.  
@@ -67,7 +68,7 @@ To connect with the USB cable, perform the following steps:
    
 <p align="center"><b>Figure: The Monitor Live Data tab</b></p>  
 
-11. Verify that live data is displayed, in accordance with the sensors selected in Step 8.  
+13. Verify that live data is displayed, in accordance with the sensors selected in Step 8.  
 
 
 
