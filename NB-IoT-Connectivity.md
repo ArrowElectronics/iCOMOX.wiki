@@ -9,4 +9,17 @@ Then the connection method in the iCOMOX Monitor GUI is switched to TCP/IP mode.
 
 See the [User Manual](../blob/master/iCOMOX%20User%20Manual%20release%202.7.pdf) for instructions for configuring the connection and further details. Refer to the section "Connecting the iCOMOX NB-IoT to a TCP Server Over NB-IoT."
 
+A thorough explanation for NB-IoT is outside the scope of this documentation because it depends on many factors such as wireless provider, firewall settings, and so on. An example is nevertheless provided below using a SIM card provided by 1NCE.
+
+* Start the iCOMOX Monitor software.
+* Select the appropriate COM port.
+* Click on the radio button for USB
+* Click the Connect button. The button turns green to indicate connection.
+* Select the Configuration tab and deselect the checkbox "Raw sensors data to acquire"
+
+![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_config_settings.png)
+
+
+* Select the E2PROM tab and enter the Context type, authentication, and APN settings for your wireless provider.
+
 ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_eeprom_settings_for_1nce.png)
