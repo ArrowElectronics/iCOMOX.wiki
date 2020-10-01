@@ -24,3 +24,7 @@ A thorough explanation for NB-IoT is outside the scope of this documentation bec
 * Enter the IP address and port for the server you plan to connect your iCOMOX device to.
 
 ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_eeprom_settings_for_1nce.png)
+
+* Click Program EEPROM then Verify EEPROM
+* Open iCOMOX Software on the server located at the remote address specified in E2PROM tab.
+* Click on Live Data tab and watch for data collection.
