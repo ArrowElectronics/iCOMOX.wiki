@@ -31,7 +31,7 @@ A thorough explanation for NB-IoT is outside the scope of this documentation bec
 ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_eeprom_settings_for_1nce.png)
 
 * Open iCOMOX Software on the server located at the remote address specified in E2PROM tab.
-* Click on the Clients tab to see available clients. Select the client that was just setup in these previous steps. For further detail and an image of this tab, see the iCOMOX User Manual and locate the section on Monitor -> Clients View.
+* Click on the Clients tab to see available clients. Select the client that was just setup in these previous steps. For further detail and an image of this tab, see the iCOMOX User Manual and locate the section that addresses Monitor -> Clients View.
 * Click on the Configuration tab, check the box "Raw sensors data to acquire", and click the Set button.
 * In the Configuration tab, click the "Reset" button to reset the remote device.
 * Click on the Live Data tab and watch for data collection.
