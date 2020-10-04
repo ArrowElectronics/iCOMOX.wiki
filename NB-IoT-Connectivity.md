@@ -23,7 +23,7 @@ A thorough explanation for NB-IoT is outside the scope of this documentation bec
 
 
 * Select the E2PROM tab and enter the Context type, authentication, and APN settings for your wireless provider.
-* Enter the IP address and port for the server you plan to connect your iCOMOX device to. (Or enter MQTT parameters if using MQTT).
+* Enter the IP address and port for the to which server you plan to connect your iCOMOX device. (Or enter MQTT parameters if using MQTT.)
 * Set the "Reconnecting delay" to 5 seconds.
 * Insure that "Manual operator selection" and "Use SSL" checkboxes are both deselected.
 * Click Program EEPROM then Verify EEPROM
