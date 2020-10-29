@@ -14,5 +14,6 @@
   * [iCOMOX NB-IoT](Structure-and-Mounting(iCOMOX-NB-IoT))
   * [iCOMOX PoE](Structure-and-Mounting(iCOMOX-PoE))
 * [Deploying iCOMOX](Deploying-iCOMOX)
+* [Ordering Info](Ordering-Info)
 
 [iCOMOX]: https://github.com/ArrowElectronics/iCOMOX/wiki
