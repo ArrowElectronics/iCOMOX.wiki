@@ -3,7 +3,7 @@
   * [iCOMOX SmartMesh IP](iCOMOX-SmartMesh-IP)
   * [iCOMOX NB-IoT](iCOMOX-NB-IoT)
   * [iCOMOX PoE](iCOMOX-PoE)
-  * [SRT ICOMOX POE SEC AI](SRT-ICOMOX-POE-SEC-AI)
+  * [SRT iCOMOX PoE SEC AI](SRT-ICOMOX-POE-SEC-AI)
 * [Quick Start using USB](Quick-Start)
   * [SmartMesh IP Connectivity](SmartMesh-IP-Connectivity)
   * [NB-IoT Connectivity](NB-IoT-Connectivity)
