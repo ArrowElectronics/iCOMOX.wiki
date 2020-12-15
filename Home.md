@@ -23,7 +23,7 @@ Click on the link the corresponds to your product.
 * [iCOMOX SmartMesh IP](iCOMOX-SmartMesh-IP)
 * [iCOMOX NB-IoT](iCOMOX-NB-IoT)
 * [iCOMOX PoE](iCOMOX-PoE)
-
+* [SRT ICOMOX POE SEC AI](SRT-ICOMOX-POE-SEC-AI)  
 
 ## Reference documentation  
 * [User Manual](../blob/master/iCOMOX%20User%20Manual%20release%202.7.pdf)
