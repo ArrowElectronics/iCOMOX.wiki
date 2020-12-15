@@ -26,4 +26,5 @@ Click on the link the corresponds to your product.
 * [SRT ICOMOX POE SEC AI](SRT-ICOMOX-POE-SEC-AI)  
 
 ## Reference documentation  
-* [User Manual](../blob/master/iCOMOX%20User%20Manual%20release%202.7.pdf)
+* [User Manual](../blob/master/iCOMOX%20User%20Manual%20release%202.7.pdf)  
+* [User Manual](../blob/master/iCOMOX%20User%20Manual%202.9.1.pdf)  
