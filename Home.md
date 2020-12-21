@@ -15,8 +15,7 @@ In the Configuration view, you can select the sensors whose data require being d
 ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Shiratech_iCOMOX_Block%20Diagram.png)
 
 ### Further Details
-See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of product features and benefits.  
-
+See [product brief](../blob/master/iCOMOX_PB.pdf) for a summary of product features and benefits.  
 
 ## Next Steps
 Click on the link the corresponds to your product.
