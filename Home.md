@@ -12,8 +12,7 @@ In the Configuration view, you can select the sensors whose data require being d
 
 ## Block Diagram  
 
-![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Siratech_ICOMOX_Block%20Diagram.png)
-
+![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/Siratech_ICOMOX_Block-%20Diagram.png)
 
 ### Further Details
 See [product brief](../blob/master/iCOMOX_PB.pdf) for a summary of product features and benefits.  
