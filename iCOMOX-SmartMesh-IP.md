@@ -19,7 +19,7 @@ The iCOMOX SmartMesh IP kit (Figure below) comprises the following four componen
    ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/iCOMOX_SMIP_Block%20Diagram.png)  
 
 ### Further Details
-See [product brief](../blob/master/board_design/iCOMOX_PB.pdf) for a summary of product features and benefits.
+See [product brief](../blob/master/iCOMOX_PB.pdf) for a summary of product features and benefits.
 
 ### Featured Products
 [Analog Devices ADuCM4050](https://www.arrow.com/en/products/search?cat=&q=ADuCM4050&r=true): Ultra low power ARM® Cortex®-M4F MCU with integrated power management  
